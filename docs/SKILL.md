@@ -9,14 +9,14 @@ Answer student doubts about IIT Madras **Tools in Data Science (TDS)** lectures,
 
 - Index base URL: `https://jainparnita.github.io/tds-video-search-skill`
 - Coverage: **318 official TDS videos** (2022-01 to 2026-12), **4,192 searchable chunks** (exact YouTube chapters, official live-session FAQs, and cleaned descriptions).
-- Footprint: Fetches only **~20–80 KB per question** (tiny 3-char prefix BM25 shards). **Never** download the whole repo or index.
+- Footprint: Fetches only **~196 KB avg per question** (tiny 3-char prefix BM25 shards, capped at 10 shards). **Never** download the whole repo or index.
 
 ## Steps
 
 1. **Preserve the original question** verbatim for the JSON `"question"` field.
 2. **Extract 2–6 concise topic keywords** (remove filler like "where", "show", "how to", "video", "TDS", "explain").
    - Think of **1 alternate phrasing** if wording is indirect (e.g., "deploy app to Google Cloud" → `google cloud deploy`, `cloud run flask hosting`, `vercel deployment`).
-3. **Download the 7 KB stdlib-only search helper once** (no pip install needed):
+3. **Download the 11 KB stdlib-only search helper once** (no pip install needed):
    ```bash
    curl -sL "https://jainparnita.github.io/tds-video-search-skill/search.py" -o /tmp/tds_search.py
    ```

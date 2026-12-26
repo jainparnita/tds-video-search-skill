@@ -1,0 +1,37 @@
+{
+  "live_skill_url": "https://jainparnita.github.io/tds-video-search-skill/SKILL.md",
+  "skill_bytes": 2933,
+  "search_py_bytes": 11336,
+  "questions": 24,
+  "valid_json": 24,
+  "hit_at_1": "20/24 (83.3%)",
+  "hit_at_5": "23/24 (95.8%)",
+  "ts_hit_150s_at_5": "21/24 (87.5%)",
+  "mrr": 0.889,
+  "avg_latency_ms": 4078.9,
+  "avg_kb_fetched": 195.6,
+  "max_kb_note": "strictly tiny shard fetches, never downloads full index",
+  "misses": [
+    [
+      1,
+      "L3JAqlep7E8",
+      0,
+      338,
+      "Where do they introduce Docker containers in the TDS workshop?"
+    ],
+    [
+      1,
+      "OndB17bigkc",
+      0,
+      567,
+      "Which 2022 lecture introduces Kumu for network visualization?"
+    ],
+    [
+      0,
+      "zxEtfHseE84",
+      0,
+      null,
+      "Where is cleaning data with OpenRefine covered?"
+    ]
+  ]
+}

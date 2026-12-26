@@ -33,10 +33,10 @@ curl -L https://jainparnita.github.io/tds-video-search-skill/SKILL.md
 ## Architecture
 
 1. **Primary Deployed Backend (GitHub Pages HTTPS CDN — zero auth, zero cold start):**
-   - `docs/SKILL.md` — concise, deterministic instructions for small LLMs (e.g., Qwen 4).
-   - `docs/search.py` — ~7 KB stdlib-only Python helper (no pip dependencies).
-   - `docs/shards/<3-char-prefix>.json` — 1,781 tiny BM25 inverted-index shards (avg 4.9 KB). A typical query fetches **~20–80 KB total**, never the full dataset.
-   - `docs/videos/<video_id>.json` — tiny per-video context JSONs for verifying timestamps.
+   - `docs/SKILL.md` — concise, deterministic instructions for small LLMs (e.g., Qwen 4). (2,933 bytes)
+   - `docs/search.py` — 11.1 KB stdlib-only Python helper (no pip dependencies).
+   - `docs/shards/s_<3-char-prefix>.json` — 1,781 tiny BM25 inverted-index shards (avg 4.9 KB). A live query fetches **~196 KB avg** (capped at 10 shards), never the full dataset.
+   - `docs/videos/<video_id>.json` — tiny per-video context JSONs (< 2 KB) for verifying timestamps.
 2. **Optional Server-Side Backend (Cloudflare Workers + D1 SQLite FTS5):**
    - `src/index.js`, `schema.sql`, `wrangler.jsonc`, and `scripts/build_index.py` (which outputs `data/d1_seed.sql`, 3.2 MB).
    - Deploy when authenticated with Cloudflare:
@@ -56,6 +56,16 @@ curl -L https://jainparnita.github.io/tds-video-search-skill/SKILL.md
 | BM25 (SQLite FTS5) | 19/24 (79.2%) | 23/24 (95.8%) | 22/24 (91.7%) | 0.854 | 4.56 ms |
 | TF-IDF (cosine similarity) | 19/24 (79.2%) | 24/24 (100.0%) | 22/24 (91.7%) | 0.865 | 5.26 ms |
 | **Hybrid (BM25 + synonyms + heading + precision)** | **20/24 (83.3%)** | **24/24 (100.0%)** | **23/24 (95.8%)** | **0.917** | **8.98 ms** |
+
+### Live Deployed End-to-End Evaluation (GitHub Pages Shards, Downloaded `search.py`)
+
+- **Valid JSON output:** 24/24 (100.0%)
+- **Video Hit@1:** 20/24 (83.3%)
+- **Video Hit@5:** 23/24 (95.8%)
+- **Timestamp ≤2.5m @5:** 21/24 (87.5%)
+- **MRR:** 0.889
+- **Avg end-to-end latency:** 4.08 s (limit: 120 s)
+- **Avg network transfer per query:** 195.6 KB (limit: 100 MB)
 
 ## Files
 
