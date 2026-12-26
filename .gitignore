@@ -1,0 +1,8 @@
+_research/
+data/raw_meta/
+data/raw_transcripts/
+data/tds_index.sqlite
+data/d1_seed.sql
+__pycache__/
+*.pyc
+.DS_Store

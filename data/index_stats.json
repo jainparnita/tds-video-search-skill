@@ -1,0 +1,24 @@
+{
+  "built_at": "2026-12-26T13:23:14.075714+00:00",
+  "total_videos": 318,
+  "total_chunks": 4192,
+  "videos_with_chapters": 152,
+  "videos_with_transcripts": 0,
+  "videos_with_faq": 117,
+  "skipped_no_meta": 0,
+  "oldest_upload_date": "20220105",
+  "newest_upload_date": "20261221",
+  "source_group_counts": {
+    "course_lecture": 69,
+    "live_session": 222,
+    "channel_video": 8,
+    "stream": 19
+  },
+  "chunk_type_counts": {
+    "chapter": 2162,
+    "description": 318,
+    "faq": 1712
+  },
+  "sqlite_size_kb": 4828.0,
+  "d1_sql_size_kb": 3214.7
+}

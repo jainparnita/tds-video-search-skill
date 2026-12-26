@@ -1,0 +1,5014 @@
+[
+  {
+    "id": "wxU5evDz3gI",
+    "url": "https://www.youtube.com/watch?v=wxU5evDz3gI",
+    "title": "L3: Discover the problem 1 case study | defining real world data science problems",
+    "duration": 386,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "HvbobFIOHIw",
+    "url": "https://www.youtube.com/watch?v=HvbobFIOHIw",
+    "title": "Discover the problem 2 Examples",
+    "duration": 1320,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "1LyblMkJzOo",
+    "url": "https://www.youtube.com/watch?v=1LyblMkJzOo",
+    "title": "Get the Data Introduction",
+    "duration": 1114,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\data-sourcing.md"
+    ]
+  },
+  {
+    "id": "f0PZ-pphAXE",
+    "url": "https://www.youtube.com/watch?v=f0PZ-pphAXE",
+    "title": "L4: Get the data nominatim open street maps | nominatim python tutorial with examples",
+    "duration": 280,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\nominatim-api-with-python.md"
+    ]
+  },
+  {
+    "id": "IafLrvnamAw",
+    "url": "https://www.youtube.com/watch?v=IafLrvnamAw",
+    "title": "L8: Get the data BBC weather location service | extracting location ids with python requests & json",
+    "duration": 356,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\bbc-weather-api-with-python.md"
+    ]
+  },
+  {
+    "id": "OCl6UdpmzRQ",
+    "url": "https://www.youtube.com/watch?v=OCl6UdpmzRQ",
+    "title": "L5: Get the data scraping with EXCEL | web scraping & power query tutorial for data import & refresh",
+    "duration": 398,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\scraping-with-excel.md"
+    ]
+  },
+  {
+    "id": "TTzcXj92zaw",
+    "url": "https://www.youtube.com/watch?v=TTzcXj92zaw",
+    "title": "L6: Get the data scraping with PYTHON | web scraping tutorial using beautifulsoup & pandas",
+    "duration": 564,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "b6puvm-QEY0",
+    "url": "https://www.youtube.com/watch?v=b6puvm-QEY0",
+    "title": "L7: Get the data WIKIMEDIA | data scraping with python pandas library & automation",
+    "duration": 287,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md",
+      "topics\\wikipedia-data-with-python.md"
+    ]
+  },
+  {
+    "id": "Uc4DgQJDRoI",
+    "url": "https://www.youtube.com/watch?v=Uc4DgQJDRoI",
+    "title": "L9: Get the data scrape BBC weather with PYTHON | | weather scraping using beautifulsoup & pandas",
+    "duration": 760,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\bbc-weather-api-with-python.md"
+    ]
+  },
+  {
+    "id": "3Xw9YGh00aM",
+    "url": "https://www.youtube.com/watch?v=3Xw9YGh00aM",
+    "title": "L12: Get the data scraping PDFs",
+    "duration": 592,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "dF3zchJJKqk",
+    "url": "https://www.youtube.com/watch?v=dF3zchJJKqk",
+    "title": "L10: Prepare the data | data transformation & cleaning using excel pandas openrefine & python",
+    "duration": 1261,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\data-preparation.md"
+    ]
+  },
+  {
+    "id": "NkpT0dDU8Y4",
+    "url": "https://www.youtube.com/watch?v=NkpT0dDU8Y4",
+    "title": "L17: Prepare the data: data aggregation | pivot tables & visualizations with COVID-19 dataset",
+    "duration": 1312,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\data-aggregation-in-excel.md"
+    ]
+  },
+  {
+    "id": "2n1qqEidxe0",
+    "url": "https://www.youtube.com/watch?v=2n1qqEidxe0",
+    "title": "L11: Prepare the data: cleaning with EXCEL | trim, find & replace, pivot tables & data analysis",
+    "duration": 416,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "9b5ZvIRFCek",
+    "url": "https://www.youtube.com/watch?v=9b5ZvIRFCek",
+    "title": "L13: Prepare the data: image labelling",
+    "duration": 392,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "gR2IY5Naja0",
+    "url": "https://www.youtube.com/watch?v=gR2IY5Naja0",
+    "title": "L14: Data transformation: EXCEL | pivot tables, ratios & data cleaning",
+    "duration": 503,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\data-transformation-in-excel.md"
+    ]
+  },
+  {
+    "id": "CDwZPie29QQ",
+    "url": "https://www.youtube.com/watch?v=CDwZPie29QQ",
+    "title": "L15: Prepare the data: data profiling | generate reports in python",
+    "duration": 472,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "cX_2MkShlJk",
+    "url": "https://www.youtube.com/watch?v=cX_2MkShlJk",
+    "title": "L18: Prepare the data: cleaning with OPENREFINE | standardize & merge duplicate entities",
+    "duration": 360,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "zguYP_cUC6g",
+    "url": "https://www.youtube.com/watch?v=zguYP_cUC6g",
+    "title": "L19: Prepare the data: cleaning with OPENREFINE2 | advanced clustering & data standardization",
+    "duration": 343,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "lXHCyhO7DmY",
+    "url": "https://www.youtube.com/watch?v=lXHCyhO7DmY",
+    "title": "L16: Model the data: correlation with EXCEL | detect relationships & outliers in COVID-19 data",
+    "duration": 606,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\correlation-with-excel.md"
+    ]
+  },
+  {
+    "id": "AERQBMIHwXA",
+    "url": "https://www.youtube.com/watch?v=AERQBMIHwXA",
+    "title": "L22: Model the data: regression with EXCEL | linear regression & trend analysis",
+    "duration": 541,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\regression-with-excel.md"
+    ]
+  },
+  {
+    "id": "aedA2javxvE",
+    "url": "https://www.youtube.com/watch?v=aedA2javxvE",
+    "title": "L20: Model the data: forecasting with PYTHON | time series analysis & ARIMA models",
+    "duration": 689,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "XsOihX38Bg0",
+    "url": "https://www.youtube.com/watch?v=XsOihX38Bg0",
+    "title": "L23: Model the data: classification with PYTHON",
+    "duration": 999,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "CRSljunxjnk",
+    "url": "https://www.youtube.com/watch?v=CRSljunxjnk",
+    "title": "L24: Model the data",
+    "duration": 259,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\data-analysis.md"
+    ]
+  },
+  {
+    "id": "lcMWH67TiWE",
+    "url": "https://www.youtube.com/watch?v=lcMWH67TiWE",
+    "title": "L21: Model the data: clustering with PYTHON",
+    "duration": 759,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "l81xLqR8tjg",
+    "url": "https://www.youtube.com/watch?v=l81xLqR8tjg",
+    "title": "L25: Model the data: image classification using KERAS",
+    "duration": 924,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "hC47vWauvfk",
+    "url": "https://www.youtube.com/watch?v=hC47vWauvfk",
+    "title": "L26: Model the data: image classification using GOOGLE AUTOML",
+    "duration": 417,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "WMUt7NOJGbo",
+    "url": "https://www.youtube.com/watch?v=WMUt7NOJGbo",
+    "title": "L29: Model the data | building machine learning pipelines with PyCaret",
+    "duration": 1053,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "XkxRDql00UU",
+    "url": "https://www.youtube.com/watch?v=XkxRDql00UU",
+    "title": "L27: Design the output | communicating insights with visualizations & dashboards",
+    "duration": 298,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\data-visualization.md"
+    ]
+  },
+  {
+    "id": "judFpVgfsV4",
+    "url": "https://www.youtube.com/watch?v=judFpVgfsV4",
+    "title": "L32: Forecasting & visualization in excel | time series & correlation analysis",
+    "duration": 1304,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\visualizing-forecasts-with-excel.md"
+    ]
+  },
+  {
+    "id": "wkbYLFEBCJg",
+    "url": "https://www.youtube.com/watch?v=wkbYLFEBCJg",
+    "title": "L28: Modern tools to simplify deep learning models |sentiment analysis with EXCEL",
+    "duration": 1035,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "A9WX7HaS1eU",
+    "url": "https://www.youtube.com/watch?v=A9WX7HaS1eU",
+    "title": "L31: Modern tools to simplify deep learning models | text classification with python",
+    "duration": 457,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "m_qayAJt-yE",
+    "url": "https://www.youtube.com/watch?v=m_qayAJt-yE",
+    "title": "L33: Modern tools to simplify deep learning models | geospatial analysis with python",
+    "duration": 570,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\geospatial-analysis-with-python.md"
+    ]
+  },
+  {
+    "id": "aPeswvGEI2k",
+    "url": "https://www.youtube.com/watch?v=aPeswvGEI2k",
+    "title": "L30: Getting started with bableau | beginner\u2019s guide to dashboards",
+    "duration": 1033,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "Ec1Puv54Pxo",
+    "url": "https://www.youtube.com/watch?v=Ec1Puv54Pxo",
+    "title": "L34: Multiple data source in tableau | data joining & blending",
+    "duration": 605,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "DxDCA4UU34I",
+    "url": "https://www.youtube.com/watch?v=DxDCA4UU34I",
+    "title": "L37: Dynamic dashboard | interactive data storytelling",
+    "duration": 465,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "OndB17bigkc",
+    "url": "https://www.youtube.com/watch?v=OndB17bigkc",
+    "title": "L35: Design your output | tools for specialized visualizationswith kumu | network of actors",
+    "duration": 853,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\visualizing-network-data-with-kumu.md"
+    ]
+  },
+  {
+    "id": "uPL3VuRqOy4",
+    "url": "https://www.youtube.com/watch?v=uPL3VuRqOy4",
+    "title": "L36: Modern tools to simplify deep learning models- cluster the network of actors",
+    "duration": 971,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\network-analysis-in-python.md"
+    ]
+  },
+  {
+    "id": "tJhehs0o-ik",
+    "url": "https://www.youtube.com/watch?v=tJhehs0o-ik",
+    "title": "L39: Design your output- geospatial analysis | creating shapefiles with QGIS",
+    "duration": 1075,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\geospatial-analysis-with-qgis.md"
+    ]
+  },
+  {
+    "id": "tALHKo26X_A",
+    "url": "https://www.youtube.com/watch?v=tALHKo26X_A",
+    "title": "L41: Narrate a story | data storytelling with numbers,text, and illustrations",
+    "duration": 210,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "CRNJerr3pI4",
+    "url": "https://www.youtube.com/watch?v=CRNJerr3pI4",
+    "title": "L38: Narrate your story with excel | creating data narratives",
+    "duration": 554,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\narratives-with-excel.md"
+    ]
+  },
+  {
+    "id": "eHmvCNhZiWg",
+    "url": "https://www.youtube.com/watch?v=eHmvCNhZiWg",
+    "title": "L40: Narrate your story with power BI | smart narratives & Interactive visualizations",
+    "duration": 365,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "b_Qojb9gLzA",
+    "url": "https://www.youtube.com/watch?v=b_Qojb9gLzA",
+    "title": "L44: Narrate your story | narratives with quill on tableau",
+    "duration": 1055,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "HZDqCQBpHGI",
+    "url": "https://www.youtube.com/watch?v=HZDqCQBpHGI",
+    "title": "L42: Comic narratives with google sheets & comicgen | data storytelling made fun",
+    "duration": 981,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md",
+      "topics\\narratives-with-comics.md"
+    ]
+  },
+  {
+    "id": "JvU8jfwwfsY",
+    "url": "https://www.youtube.com/watch?v=JvU8jfwwfsY",
+    "title": "L43: Get the data | text to columns in excel for data cleaning",
+    "duration": 320,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "w8WW_DZIEbk",
+    "url": "https://www.youtube.com/watch?v=w8WW_DZIEbk",
+    "title": "L47: Deploy the results | anonymization, apps & hosting with streamlit & heroku",
+    "duration": 765,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "iT5sS1dWMcc",
+    "url": "https://www.youtube.com/watch?v=iT5sS1dWMcc",
+    "title": "L46: Streamlit & colab | credit card approval prediction",
+    "duration": 494,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "V5dl7zkKXC0",
+    "url": "https://www.youtube.com/watch?v=V5dl7zkKXC0",
+    "title": "L45: Deploying streamlit apps on heroku | end-to-end tutorial",
+    "duration": 396,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "227VXdpgTYM",
+    "url": "https://www.youtube.com/watch?v=227VXdpgTYM",
+    "title": "L50: Hosting comparison | heroku, glitch, netlify & vercel",
+    "duration": 306,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "3OeMOb7gByE",
+    "url": "https://www.youtube.com/watch?v=3OeMOb7gByE",
+    "title": "L49: Discover the data - introduction",
+    "duration": 64,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "GY5l_5RpVZM",
+    "url": "https://www.youtube.com/watch?v=GY5l_5RpVZM",
+    "title": "L55: Sources of data",
+    "duration": 1160,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "u8PIxqsi1kk",
+    "url": "https://www.youtube.com/watch?v=u8PIxqsi1kk",
+    "title": "L48: Types of datasets | structured, semi-structured & unstructured data",
+    "duration": 606,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "HlsqT0r9wAM",
+    "url": "https://www.youtube.com/watch?v=HlsqT0r9wAM",
+    "title": "L51: Types of values | categorical, numerical & composite",
+    "duration": 435,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "NNiFxgANu8Y",
+    "url": "https://www.youtube.com/watch?v=NNiFxgANu8Y",
+    "title": "L52: Discover the data - summary",
+    "duration": 79,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "7du7xkqeu4s",
+    "url": "https://www.youtube.com/watch?v=7du7xkqeu4s",
+    "title": "L56: Clean up data in EXCEL",
+    "duration": 444,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\data-cleansing-in-excel.md"
+    ]
+  },
+  {
+    "id": "fQeADnqiOAg",
+    "url": "https://www.youtube.com/watch?v=fQeADnqiOAg",
+    "title": "L54: Convert text to columns in excel",
+    "duration": 319,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\splitting-text-in-excel.md"
+    ]
+  },
+  {
+    "id": "kFVxdBhLa_A",
+    "url": "https://www.youtube.com/watch?v=kFVxdBhLa_A",
+    "title": "L53: Discover the data profile with python",
+    "duration": 470,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\profiling-data-with-python.md"
+    ]
+  },
+  {
+    "id": "zxEtfHseE84",
+    "url": "https://www.youtube.com/watch?v=zxEtfHseE84",
+    "title": "L58: Cleaning data with openrefine",
+    "duration": 372,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\cleaning-data-with-openrefine.md"
+    ]
+  },
+  {
+    "id": "OTRamjRb7P4",
+    "url": "https://www.youtube.com/watch?v=OTRamjRb7P4",
+    "title": "L59: Image labelling with chess pieces",
+    "duration": 496,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "sUTJb0F9eBw",
+    "url": "https://www.youtube.com/watch?v=sUTJb0F9eBw",
+    "title": "L60: Outlier detection with excel",
+    "duration": 480,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\outlier-detection-with-excel.md"
+    ]
+  },
+  {
+    "id": "59u3XMiSyro",
+    "url": "https://www.youtube.com/watch?v=59u3XMiSyro",
+    "title": "L57: Image classification with python(keras)",
+    "duration": 922,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "z4MUpn4FRTw",
+    "url": "https://www.youtube.com/watch?v=z4MUpn4FRTw",
+    "title": "L62: Image auto classification with google cloud vision",
+    "duration": 480,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "yDoKlKyxClQ",
+    "url": "https://www.youtube.com/watch?v=yDoKlKyxClQ",
+    "title": "L61: Get the data scraping PDFs",
+    "duration": 637,
+    "sources": [
+      "course_66",
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\scraping-pdfs-with-tabula.md"
+    ]
+  },
+  {
+    "id": "aF93i6zVVQg",
+    "url": "https://www.youtube.com/watch?v=aF93i6zVVQg",
+    "title": "L63: Narrate a story",
+    "duration": 210,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\data-storytelling.md"
+    ]
+  },
+  {
+    "id": "YSGZjCxhIkk",
+    "url": "https://www.youtube.com/watch?v=YSGZjCxhIkk",
+    "title": "L65: Deploy the results",
+    "duration": 764,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "DH0Q4LiSgkE",
+    "url": "https://www.youtube.com/watch?v=DH0Q4LiSgkE",
+    "title": "L66: Podcast",
+    "duration": 558,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "isipUVKESJw",
+    "url": "https://www.youtube.com/watch?v=isipUVKESJw",
+    "title": "L64: Tools in data science - activities",
+    "duration": 130,
+    "sources": [
+      "course_66"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "_gpBxglbDY4",
+    "url": "https://www.youtube.com/watch?v=_gpBxglbDY4",
+    "title": "\"Using Inspect element to find APIs\"",
+    "duration": 218,
+    "sources": [
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\archive.md"
+    ]
+  },
+  {
+    "id": "oi4fDzqsCes",
+    "url": "https://www.youtube.com/watch?v=oi4fDzqsCes",
+    "title": "Network analysis \u2013 filtering by year'?",
+    "duration": 2009,
+    "sources": [
+      "course_17"
+    ],
+    "repo_files": [
+      "topics\\visualizing-network-data-with-kumu.md"
+    ]
+  },
+  {
+    "id": "wjmETHEwJSQ",
+    "url": "https://www.youtube.com/watch?v=wjmETHEwJSQ",
+    "title": "Geospatial Analysis - Live Coding",
+    "duration": 1936,
+    "sources": [
+      "course_17"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "VTBwpPT3A3U",
+    "url": "https://www.youtube.com/watch?v=VTBwpPT3A3U",
+    "title": "2025-01-15 Introduction to Tools for Data Science Jan 25",
+    "duration": 4726,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250115-VTBwpPT3A3U.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "1H5Aq7HjqwQ",
+    "url": "https://www.youtube.com/watch?v=1H5Aq7HjqwQ",
+    "title": "2025-01-16 Week 1 - Session 1 - TDS Jan 25",
+    "duration": 7192,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250116-1H5Aq7HjqwQ.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "hG5WqtbpfkI",
+    "url": "https://www.youtube.com/watch?v=hG5WqtbpfkI",
+    "title": "2025-01-17 Week 1 - Session 2 - TDS Jan 25",
+    "duration": 8227,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250117-hG5WqtbpfkI.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "aJnygTpma7M",
+    "url": "https://www.youtube.com/watch?v=aJnygTpma7M",
+    "title": "2025-01-20 Week 2 - Session 1 - TDS Jan 25",
+    "duration": 7430,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250120-aJnygTpma7M.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "0e0RhXREnxU",
+    "url": "https://www.youtube.com/watch?v=0e0RhXREnxU",
+    "title": "2025-01-21 Week 2 - Session 2 - TDS Jan 25",
+    "duration": 8148,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250121-0e0RhXREnxU.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "QnLi-C_LiXk",
+    "url": "https://www.youtube.com/watch?v=QnLi-C_LiXk",
+    "title": "2025-01-22 Week 2 - Session 3 - TDS Jan 25",
+    "duration": 4758,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250122-QnLi-C_LiXk.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "TxGY540ru3A",
+    "url": "https://www.youtube.com/watch?v=TxGY540ru3A",
+    "title": "2025-01-23 Week 2 - Session 4 - TDS Jan 25",
+    "duration": 7505,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250123-TxGY540ru3A.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "lmSMQ5LWa30",
+    "url": "https://www.youtube.com/watch?v=lmSMQ5LWa30",
+    "title": "2025-01-28 Week 3 - Session 1 - TDS Jan 25",
+    "duration": 7234,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250128-lmSMQ5LWa30.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "EPiVIP97fzI",
+    "url": "https://www.youtube.com/watch?v=EPiVIP97fzI",
+    "title": "2025-01-29 Week 3 - Session 2 - TDS Jan 25",
+    "duration": 5284,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250129-EPiVIP97fzI.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "6VfrL5b8lLc",
+    "url": "https://www.youtube.com/watch?v=6VfrL5b8lLc",
+    "title": "2025-01-30 Week 3 - Session 3 - TDS Jan 25",
+    "duration": 9306,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250130-6VfrL5b8lLc.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "sdg4N-H4BR0",
+    "url": "https://www.youtube.com/watch?v=sdg4N-H4BR0",
+    "title": "2025-01-31 Week 3 - Session 4 - TDS Jan 25",
+    "duration": 9934,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250131-sdg4N-H4BR0.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "tsn7B7mDzw8",
+    "url": "https://www.youtube.com/watch?v=tsn7B7mDzw8",
+    "title": "2025-02-01 Week 3 - Session 5 - TDS Jan 25",
+    "duration": 9277,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250201-tsn7B7mDzw8.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "8A7Z_PN_PzQ",
+    "url": "https://www.youtube.com/watch?v=8A7Z_PN_PzQ",
+    "title": "2025-02-04 Week 4 - Session 1 - TDS Jan 25",
+    "duration": 5229,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250204-8A7Z_PN_PzQ.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "u5RFmePd7NQ",
+    "url": "https://www.youtube.com/watch?v=u5RFmePd7NQ",
+    "title": "2025-02-06 Week 4 - Session 3 - TDS Jan 25",
+    "duration": 8646,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250206-u5RFmePd7NQ.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "SiW-rcMk0Nk",
+    "url": "https://www.youtube.com/watch?v=SiW-rcMk0Nk",
+    "title": "2025-02-06 Week 4 - Session 4 - TDS Jan 25",
+    "duration": 8185,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250207-SiW-rcMk0Nk.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "jXj6bqy4R4c",
+    "url": "https://www.youtube.com/watch?v=jXj6bqy4R4c",
+    "title": "2025-02-11 Week 5 - Session 1 - TDS Jan 25",
+    "duration": 14260,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250212-jXj6bqy4R4c.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "NMnwKp5tR-w",
+    "url": "https://www.youtube.com/watch?v=NMnwKp5tR-w",
+    "title": "2025-02-13 Week 5 - Session 3 - TDS Jan 25",
+    "duration": 11564,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250214-NMnwKp5tR-w.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "1UbY1R4lrFk",
+    "url": "https://www.youtube.com/watch?v=1UbY1R4lrFk",
+    "title": "2025-02-18 Week 6 - Session 1 - TDS Jan 25",
+    "duration": 7739,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250219-1UbY1R4lrFk.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "NkUmOagUORE",
+    "url": "https://www.youtube.com/watch?v=NkUmOagUORE",
+    "title": "2025-02-15 Week 5 - Session 4 - TDS Jan 25",
+    "duration": 15436,
+    "sources": [
+      "live_pl",
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "nrk19yJnXgM",
+    "url": "https://www.youtube.com/watch?v=nrk19yJnXgM",
+    "title": "2025-02-26 Week 7 - Session 2 - TDS Jan 25",
+    "duration": 18486,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250228-nrk19yJnXgM.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "oL-cqokYE2A",
+    "url": "https://www.youtube.com/watch?v=oL-cqokYE2A",
+    "title": "2025-02-27 Week 7 - Session 3 - TDS Jan 25",
+    "duration": 8684,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250228-oL-cqokYE2A.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "-p1yomJPJMo",
+    "url": "https://www.youtube.com/watch?v=-p1yomJPJMo",
+    "title": "2025-02-28 ROE Preparation - TDS Jan 25",
+    "duration": 12221,
+    "sources": [
+      "live_pl",
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "4P1204s1T1o",
+    "url": "https://www.youtube.com/watch?v=4P1204s1T1o",
+    "title": "2025-03-04 Week 8 - Session 2 - TDS Jan 25",
+    "duration": 2868,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250309-4P1204s1T1o.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "mJM-IfeLq1Q",
+    "url": "https://www.youtube.com/watch?v=mJM-IfeLq1Q",
+    "title": "2025-03-04 Week 8 - Session 3 - TDS Jan 25",
+    "duration": 6723,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250309-mJM-IfeLq1Q.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "zc8PDm8lMhE",
+    "url": "https://www.youtube.com/watch?v=zc8PDm8lMhE",
+    "title": "2025-03-04 Week 8 - Session 1 - TDS Jan 25",
+    "duration": 6779,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250309-zc8PDm8lMhE.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "WG_eZaACctM",
+    "url": "https://www.youtube.com/watch?v=WG_eZaACctM",
+    "title": "2025-03-12 Week 9 - Session 2 - TDS Jan 25",
+    "duration": 4496,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250314-WG_eZaACctM.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "cLJQej-Mq-Y",
+    "url": "https://www.youtube.com/watch?v=cLJQej-Mq-Y",
+    "title": "2025-03-11 Week 9 - Session 1 - TDS Jan 25",
+    "duration": 7916,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250314-cLJQej-Mq-Y.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "cRg4VDBFr2k",
+    "url": "https://www.youtube.com/watch?v=cRg4VDBFr2k",
+    "title": "2025-03-13 Week 9 - Session 3 - TDS Jan 25",
+    "duration": 7094,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250314-cRg4VDBFr2k.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "RToHBe6yB_4",
+    "url": "https://www.youtube.com/watch?v=RToHBe6yB_4",
+    "title": "2025-03-19 Live Session - Project 2 - Prof. Anand",
+    "duration": 4351,
+    "sources": [
+      "live_pl",
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "z3rta0JBeBc",
+    "url": "https://www.youtube.com/watch?v=z3rta0JBeBc",
+    "title": "2025-03-18 Week 10 - Session 1 - TDS Jan 25",
+    "duration": 8670,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250320-z3rta0JBeBc.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "l-F_A8P-XSs",
+    "url": "https://www.youtube.com/watch?v=l-F_A8P-XSs",
+    "title": "2025-03-20 Week 10 - Session 3 - TDS Jan 25",
+    "duration": 6281,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250324-l-F_A8P-XSs.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "WyO9CYWiP20",
+    "url": "https://www.youtube.com/watch?v=WyO9CYWiP20",
+    "title": "2025-03-25 Week 11 - Session 1 - TDS Jan 25",
+    "duration": 4651,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250327-WyO9CYWiP20.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "Kwvqd1k-VUU",
+    "url": "https://www.youtube.com/watch?v=Kwvqd1k-VUU",
+    "title": "2025-03-26 Week 11 - Session 2 - TDS Jan 25",
+    "duration": 5251,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250327-Kwvqd1k-VUU.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "Nrm9gor3Thk",
+    "url": "https://www.youtube.com/watch?v=Nrm9gor3Thk",
+    "title": "2025-03-27 Week 11 - Session 3 - TDS Jan 25",
+    "duration": 7667,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250329-Nrm9gor3Thk.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "CXRnZBaR4BY",
+    "url": "https://www.youtube.com/watch?v=CXRnZBaR4BY",
+    "title": "2025-04-08 End Term Session 1 - TDS Jan 25",
+    "duration": 7178,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250409-CXRnZBaR4BY.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "Er49fGwYnPc",
+    "url": "https://www.youtube.com/watch?v=Er49fGwYnPc",
+    "title": "2025-04-09 Live Session - Qs & As - TDS Jan 25",
+    "duration": 4792,
+    "sources": [
+      "live_pl",
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250410-Er49fGwYnPc.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "iE9xBNz1Xco",
+    "url": "https://www.youtube.com/watch?v=iE9xBNz1Xco",
+    "title": "TDS - Workshop | December 19th 2026",
+    "duration": 4765,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "aN94hQ5LoAM",
+    "url": "https://www.youtube.com/watch?v=aN94hQ5LoAM",
+    "title": "TDS - Workshop | December 13th 2026",
+    "duration": 5616,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "xy8bfmU2d2s",
+    "url": "https://www.youtube.com/watch?v=xy8bfmU2d2s",
+    "title": "TDS Course Ideation | 7th December 2026",
+    "duration": 3654,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "GAXW_9Ja4l8",
+    "url": "https://www.youtube.com/watch?v=GAXW_9Ja4l8",
+    "title": "TDS - Workshop | November 29th 2026",
+    "duration": 7585,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "EDmXVaeV-Rk",
+    "url": "https://www.youtube.com/watch?v=EDmXVaeV-Rk",
+    "title": "TDS - Workshop | November 21st 2026",
+    "duration": 5722,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "LWyGPKk7Lkg",
+    "url": "https://www.youtube.com/watch?v=LWyGPKk7Lkg",
+    "title": "TDS - Workshop | November 14th 2026",
+    "duration": 1822,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "w2Di5mJZ9kg",
+    "url": "https://www.youtube.com/watch?v=w2Di5mJZ9kg",
+    "title": "TDS - Workshop | November 1st 2026",
+    "duration": 28,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "qf2issjKKHY",
+    "url": "https://www.youtube.com/watch?v=qf2issjKKHY",
+    "title": "TDS Course Ideation | 16th November 2026",
+    "duration": 4014,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "exii_cCGolA",
+    "url": "https://www.youtube.com/watch?v=exii_cCGolA",
+    "title": "TDS Course Ideation | 23rd November 2026",
+    "duration": 3526,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "J666V1AGAy8",
+    "url": "https://www.youtube.com/watch?v=J666V1AGAy8",
+    "title": "TDS Course Ideation | 9th November 2026",
+    "duration": 4668,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "pfSfUc7_fQY",
+    "url": "https://www.youtube.com/watch?v=pfSfUc7_fQY",
+    "title": "TDS  Course Ideation 30 Nov 2026 | ROE Discussion",
+    "duration": 6507,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "wDQHJybVRD8",
+    "url": "https://www.youtube.com/watch?v=wDQHJybVRD8",
+    "title": "TDS Course Ideation | 2nd November 2026",
+    "duration": 3710,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "0XmIQWrB1p0",
+    "url": "https://www.youtube.com/watch?v=0XmIQWrB1p0",
+    "title": "TDS Course Ideation | 19th October 2026",
+    "duration": 3590,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "1wc175i0n_o",
+    "url": "https://www.youtube.com/watch?v=1wc175i0n_o",
+    "title": "TDS Course Ideation | 12th October 2026",
+    "duration": 4423,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "T5h3_1NLq3M",
+    "url": "https://www.youtube.com/watch?v=T5h3_1NLq3M",
+    "title": "TDS Bootcamp Session 2 | 9th October 2026",
+    "duration": 5940,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "5VlLzRRk3H4",
+    "url": "https://www.youtube.com/watch?v=5VlLzRRk3H4",
+    "title": "TDS Bootcamp Session 1 | 8th October 2026",
+    "duration": 8457,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "FoIePW0b24o",
+    "url": "https://www.youtube.com/watch?v=FoIePW0b24o",
+    "title": "26-10-05 TDS Course Ideation",
+    "duration": 4662,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "O_ik-2dRiTs",
+    "url": "https://www.youtube.com/watch?v=O_ik-2dRiTs",
+    "title": "2026 02 05  ET - Session 1 TDS Jan 2026",
+    "duration": 3821,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "qFmCZCFhlyA",
+    "url": "https://www.youtube.com/watch?v=qFmCZCFhlyA",
+    "title": "2026 03 01 Week 3 - Session 2 TDS Jan 2026",
+    "duration": 6596,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "LDoTchWA_WI",
+    "url": "https://www.youtube.com/watch?v=LDoTchWA_WI",
+    "title": "2026 02 28 Week 3 - Session 3 TDS Jan 2026",
+    "duration": 4988,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "92WRy_IJXDU",
+    "url": "https://www.youtube.com/watch?v=92WRy_IJXDU",
+    "title": "2026 02 27 Week 3 - Session 2 TDS Jan 2026",
+    "duration": 5219,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "eiSae19jg24",
+    "url": "https://www.youtube.com/watch?v=eiSae19jg24",
+    "title": "2026 02 22 Week 3 - Session 1 TDS Jan 2026",
+    "duration": 4718,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "zRkptcPKAow",
+    "url": "https://www.youtube.com/watch?v=zRkptcPKAow",
+    "title": "2026 02 21 Week 2 - Session 3 TDS Jan 2026",
+    "duration": 3936,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "MLTjY6CqFnI",
+    "url": "https://www.youtube.com/watch?v=MLTjY6CqFnI",
+    "title": "2026 02 20 Week 2 - Session 2 TDS Jan 2026",
+    "duration": 4617,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "Nk5dvjTboHg",
+    "url": "https://www.youtube.com/watch?v=Nk5dvjTboHg",
+    "title": "2026 02 19 Week 2 - Session 1 TDS Jan 2026",
+    "duration": 4047,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "6Y_TxEcviGs",
+    "url": "https://www.youtube.com/watch?v=6Y_TxEcviGs",
+    "title": "2026 02 14 Week 1 - Session 3 TDS Jan 2026",
+    "duration": 11793,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "LIbetMzVVa4",
+    "url": "https://www.youtube.com/watch?v=LIbetMzVVa4",
+    "title": "2026 02 15 Week 1 - Session 4 TDS Jan 2026",
+    "duration": 6914,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "29mRGxTfRvg",
+    "url": "https://www.youtube.com/watch?v=29mRGxTfRvg",
+    "title": "2026 02 08 Week 1 - Session 2 TDS Jan 2026",
+    "duration": 6156,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "0Nvi6wUINiM",
+    "url": "https://www.youtube.com/watch?v=0Nvi6wUINiM",
+    "title": "2026 02 07 Week 1 - Session 1 TDS Jan 2026",
+    "duration": 5650,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "VnA_GGHPRJY",
+    "url": "https://www.youtube.com/watch?v=VnA_GGHPRJY",
+    "title": "2026 01 18 Bootcamp - Session 4 TDS Jan 2026",
+    "duration": 7694,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "dmb5hdu6ybs",
+    "url": "https://www.youtube.com/watch?v=dmb5hdu6ybs",
+    "title": "2026 01 18 Bootcamp - Session 3 TDS Jan 2026",
+    "duration": 5352,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "o_T-a7KFVRo",
+    "url": "https://www.youtube.com/watch?v=o_T-a7KFVRo",
+    "title": "2026 01 17 Bootcamp - Session 2 TDS Jan 2026",
+    "duration": 9814,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "CpN8MjOZ-iI",
+    "url": "https://www.youtube.com/watch?v=CpN8MjOZ-iI",
+    "title": "2026 01 17 Bootcamp - Session 1 TDS Jan 2026",
+    "duration": 7974,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "f7feT-Q1MDE",
+    "url": "https://www.youtube.com/watch?v=f7feT-Q1MDE",
+    "title": "2025 11 16 Project 2 - Session 3 TDS Sep 2025",
+    "duration": 5257,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "eVi5w9Gbqow",
+    "url": "https://www.youtube.com/watch?v=eVi5w9Gbqow",
+    "title": "2025 11 15 Project 2 - Session 2 TDS Sep 2025",
+    "duration": 1281,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "ZkXwColu3AI",
+    "url": "https://www.youtube.com/watch?v=ZkXwColu3AI",
+    "title": "2025 11 10 Project 2 - Session 1 TDS Sep 2025",
+    "duration": 5960,
+    "sources": [
+      "channel_videos"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "DKsLTjU17pg",
+    "url": "https://www.youtube.com/watch?v=DKsLTjU17pg",
+    "title": "2025 10 22 Project 1 - Session 4 TDS Sep 2025",
+    "duration": 3549,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20251027-DKsLTjU17pg.md"
+    ]
+  },
+  {
+    "id": "oIRt0G84Wkw",
+    "url": "https://www.youtube.com/watch?v=oIRt0G84Wkw",
+    "title": "2025 10 15Project 1 - Session 3 TDS Sep 2025",
+    "duration": 5633,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20251027-oIRt0G84Wkw.md"
+    ]
+  },
+  {
+    "id": "ADcc4Us-4Wg",
+    "url": "https://www.youtube.com/watch?v=ADcc4Us-4Wg",
+    "title": "2025 10 11 Project 1 - Session 2 TDS Sep 2025",
+    "duration": 4838,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20251027-ADcc4Us-4Wg.md"
+    ]
+  },
+  {
+    "id": "uCvUrIX7wuw",
+    "url": "https://www.youtube.com/watch?v=uCvUrIX7wuw",
+    "title": "2025 10 10 Week 4 - Session 2 TDS Sep 2025",
+    "duration": 10743,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20251027-uCvUrIX7wuw.md"
+    ]
+  },
+  {
+    "id": "T0CWuCO5Tz0",
+    "url": "https://www.youtube.com/watch?v=T0CWuCO5Tz0",
+    "title": "2025 10 08 Week 4 - Session 1 TDS Sep 2025",
+    "duration": 3647,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20251012-T0CWuCO5Tz0.md"
+    ]
+  },
+  {
+    "id": "Fohyjr7CVsg",
+    "url": "https://www.youtube.com/watch?v=Fohyjr7CVsg",
+    "title": "2025 10 06 Week 3 - Session 2 TDS Sep 2025",
+    "duration": 9565,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20251007-Fohyjr7CVsg.md"
+    ]
+  },
+  {
+    "id": "Eb_7ngnH3qM",
+    "url": "https://www.youtube.com/watch?v=Eb_7ngnH3qM",
+    "title": "2025 10 05 Week 3 - Session 1 TDS Sep 2025",
+    "duration": 7590,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20251007-Eb_7ngnH3qM.md"
+    ]
+  },
+  {
+    "id": "UlUf6roSG3c",
+    "url": "https://www.youtube.com/watch?v=UlUf6roSG3c",
+    "title": "2025 10 04 Project 1 - Session 1 TDS Sep 2025",
+    "duration": 8693,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20251005-UlUf6roSG3c.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "0x5WK-Haz7Y",
+    "url": "https://www.youtube.com/watch?v=0x5WK-Haz7Y",
+    "title": "2025 10 03 week 2 - Session 4 TDS Sep 2025",
+    "duration": 8180,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20251004-0x5WK-Haz7Y.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "dZtLGbQ_EW8",
+    "url": "https://www.youtube.com/watch?v=dZtLGbQ_EW8",
+    "title": "2025 09 30 week 2 - Session 3 TDS Sep 2025",
+    "duration": 6316,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20251004-dZtLGbQ_EW8.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "4ojO3e2PmP8",
+    "url": "https://www.youtube.com/watch?v=4ojO3e2PmP8",
+    "title": "2025 09 28 week 2 - Session 2 TDS Sep 2025",
+    "duration": 9412,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250929-4ojO3e2PmP8.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "ytGxUwBkcXU",
+    "url": "https://www.youtube.com/watch?v=ytGxUwBkcXU",
+    "title": "2025 09 27 week 2 - Session 1 TDS Sep 2025",
+    "duration": 10405,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250929-ytGxUwBkcXU.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "vBqJUhbZU3c",
+    "url": "https://www.youtube.com/watch?v=vBqJUhbZU3c",
+    "title": "2025 09 24 week 1 - Session 5 TDS Sep 2025",
+    "duration": 6064,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250929-vBqJUhbZU3c.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "thACpPPTR1I",
+    "url": "https://www.youtube.com/watch?v=thACpPPTR1I",
+    "title": "2025 09 29 Week 1 - Session 4 TDS Sep 2025",
+    "duration": 5901,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250929-thACpPPTR1I.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "RoRy1jKewhA",
+    "url": "https://www.youtube.com/watch?v=RoRy1jKewhA",
+    "title": "2025 09 21 Week 1 - Session 2 TDS Sep 2025",
+    "duration": 9455,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250922-RoRy1jKewhA.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "sXlsRhw5X94",
+    "url": "https://www.youtube.com/watch?v=sXlsRhw5X94",
+    "title": "2025 09 22 Week 1 - Session 3 TDS Sep 2025",
+    "duration": 7106,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250922-sXlsRhw5X94.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "B7iHBHCruCc",
+    "url": "https://www.youtube.com/watch?v=B7iHBHCruCc",
+    "title": "2025 09 20 Week 1 - Session 1 TDS Sep 2025",
+    "duration": 10348,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250921-B7iHBHCruCc.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "FXZzXm2_3KI",
+    "url": "https://www.youtube.com/watch?v=FXZzXm2_3KI",
+    "title": "2025 08 04 project 2 - Q&A 2 TDS May 2025",
+    "duration": 7144,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250806-FXZzXm2_3KI.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "PZMAApzlJCo",
+    "url": "https://www.youtube.com/watch?v=PZMAApzlJCo",
+    "title": "2025 07 26 project 2 - Session 2 TDS May 2025",
+    "duration": 6169,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "p_OgYP-6IdU",
+    "url": "https://www.youtube.com/watch?v=p_OgYP-6IdU",
+    "title": "2025 07 24 project 2 - Session 1 TDS May 2025",
+    "duration": 6634,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "miNphxMz9wc",
+    "url": "https://www.youtube.com/watch?v=miNphxMz9wc",
+    "title": "2025 07 21 project 2 - Q&A 1 TDS May 2025",
+    "duration": 5579,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "afaqw038F4Q",
+    "url": "https://www.youtube.com/watch?v=afaqw038F4Q",
+    "title": "2025 07 18 MOCK ROE  session 4 - TDS May 2025",
+    "duration": 7651,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250719-afaqw038F4Q.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "bS-ZFSTHoqI",
+    "url": "https://www.youtube.com/watch?v=bS-ZFSTHoqI",
+    "title": "2025 07 17 MOCK ROE  session 3 - TDS May 2025",
+    "duration": 5590,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "4ZM-krZjvDQ",
+    "url": "https://www.youtube.com/watch?v=4ZM-krZjvDQ",
+    "title": "2025 07 16 MOCK ROE  session 2 - TDS May 2025",
+    "duration": 3216,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "oHDT0CjHpr8",
+    "url": "https://www.youtube.com/watch?v=oHDT0CjHpr8",
+    "title": "2025 07 10 MOCK ROE  session1 - TDS May 2025",
+    "duration": 6980,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "ijia1cLUQck",
+    "url": "https://www.youtube.com/watch?v=ijia1cLUQck",
+    "title": "2025 07 06 Week 6 Session 2 - TDS May 2025",
+    "duration": 6562,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "kY27w7bXyac",
+    "url": "https://www.youtube.com/watch?v=kY27w7bXyac",
+    "title": "2025 07 05 Week 6 Session 1 - TDS May 2025",
+    "duration": 4634,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "eFa-LofjwfM",
+    "url": "https://www.youtube.com/watch?v=eFa-LofjwfM",
+    "title": "2025 06 28 Week 5 Session 1 - TDS May 2025",
+    "duration": 7695,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "RFIsZSZhqGs",
+    "url": "https://www.youtube.com/watch?v=RFIsZSZhqGs",
+    "title": "2025 06 15 Week 4 1 Session 1 - TDS May 2025",
+    "duration": 5204,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "VZ05EVdj_Dk",
+    "url": "https://www.youtube.com/watch?v=VZ05EVdj_Dk",
+    "title": "2025 06 12 Project 1 - DCS TDS May 2025",
+    "duration": 3745,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "q8cZ2b7WCHI",
+    "url": "https://www.youtube.com/watch?v=q8cZ2b7WCHI",
+    "title": "2025 06 12 Project 1 Session 3 - TDS May 2025",
+    "duration": 8778,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250612-q8cZ2b7WCHI.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "PwYU_vRmcl0",
+    "url": "https://www.youtube.com/watch?v=PwYU_vRmcl0",
+    "title": "2025 06 11 Project 1 Session 2 - TDS May 2025",
+    "duration": 10788,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250612-PwYU_vRmcl0.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "eeLLWOVSc8M",
+    "url": "https://www.youtube.com/watch?v=eeLLWOVSc8M",
+    "title": "2025 06 10 Project 1 Session 1 - TDS May 2025",
+    "duration": 8920,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250611-eeLLWOVSc8M.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "PYj9eOPpH7k",
+    "url": "https://www.youtube.com/watch?v=PYj9eOPpH7k",
+    "title": "2025 05 29 Week 3 Session 4 - TDS May 2025",
+    "duration": 9863,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250531-PYj9eOPpH7k.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "qqgBvapfrCc",
+    "url": "https://www.youtube.com/watch?v=qqgBvapfrCc",
+    "title": "2025 05 28 Week 3 Session 3 - TDS May 2025",
+    "duration": 5440,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250531-qqgBvapfrCc.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "oWAaWzmOwmM",
+    "url": "https://www.youtube.com/watch?v=oWAaWzmOwmM",
+    "title": "2025 05 25 Week 3 Session 2 - TDS May 2025",
+    "duration": 5899,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250531-oWAaWzmOwmM.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "s-ZQ2I1lE7Y",
+    "url": "https://www.youtube.com/watch?v=s-ZQ2I1lE7Y",
+    "title": "2025 05 24 Week 3 Session 1 - TDS May 2025",
+    "duration": 6430,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250524-s-ZQ2I1lE7Y.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "JXiJVWisKns",
+    "url": "https://www.youtube.com/watch?v=JXiJVWisKns",
+    "title": "2025 05 23 Week 2 Session 2 - Github Actions, Docker - TDS May 2025",
+    "duration": 11854,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250524-JXiJVWisKns.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "iMLGnriiecc",
+    "url": "https://www.youtube.com/watch?v=iMLGnriiecc",
+    "title": "2025 05 22 Week 2 Session 2 - Local Lamma, Ngrok, Google Authentication  TDS May 2025",
+    "duration": 9651,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250522-iMLGnriiecc.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "Ptq0Me5tmFk",
+    "url": "https://www.youtube.com/watch?v=Ptq0Me5tmFk",
+    "title": "2025 05 21 Week 2 Session 1 TDS May 2025",
+    "duration": 9084,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250522-Ptq0Me5tmFk.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "1a2x_oDwHlk",
+    "url": "https://www.youtube.com/watch?v=1a2x_oDwHlk",
+    "title": "2025 05 17 Week 1 Session 5 TDS May 2025",
+    "duration": 9444,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250517-1a2x_oDwHlk.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "c0GXO3dh_sM",
+    "url": "https://www.youtube.com/watch?v=c0GXO3dh_sM",
+    "title": "2025 05 16 Week 1 Session 4 Env Settings, Env Variables, git and github TDS May 2025",
+    "duration": 7958,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250517-c0GXO3dh_sM.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "BCF4oFqE8Tw",
+    "url": "https://www.youtube.com/watch?v=BCF4oFqE8Tw",
+    "title": "2025 05 15 Week 1 Session 3 Linux, BASH, git & github TDS May 2025",
+    "duration": 11038,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250517-BCF4oFqE8Tw.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "TiqtXjmmKFA",
+    "url": "https://www.youtube.com/watch?v=TiqtXjmmKFA",
+    "title": "2025 05 11 Week 1   Session 2  Setup & Debugging   TDS May 2025",
+    "duration": 11005,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250515-TiqtXjmmKFA.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "iuYPkqjfvM8",
+    "url": "https://www.youtube.com/watch?v=iuYPkqjfvM8",
+    "title": "2025-05-10 Week 1 - Session 1: Introduction to TDS - TDS May 25",
+    "duration": 8983,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250512-iuYPkqjfvM8.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "l2zUly456eM",
+    "url": "https://www.youtube.com/watch?v=l2zUly456eM",
+    "title": "TA's Session   TDS \u2013 2024 11 10 19 49",
+    "duration": 5966,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250221-l2zUly456eM.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "6aOAB9L7Xjg",
+    "url": "https://www.youtube.com/watch?v=6aOAB9L7Xjg",
+    "title": "2025-02-18 Week 6 - Session 3 - TDS Jan 25",
+    "duration": 5645,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20250221-6aOAB9L7Xjg.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "HsfxebvUAH4",
+    "url": "https://www.youtube.com/watch?v=HsfxebvUAH4",
+    "title": "Mock QP - TA Session - TDS   2024 12 19 18 51",
+    "duration": 8701,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241220-HsfxebvUAH4.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "ob_OO9chM-o",
+    "url": "https://www.youtube.com/watch?v=ob_OO9chM-o",
+    "title": "Project 2   TA's Session   TDS   2024 12 05 19 52",
+    "duration": 10833,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241211-ob_OO9chM-o.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "gJyrKw3ThXo",
+    "url": "https://www.youtube.com/watch?v=gJyrKw3ThXo",
+    "title": "TA's Session   TDS   2024 12 05 19 52 GMT+05 30   Recording",
+    "duration": 10833,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241211-gJyrKw3ThXo.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "TPh1srfrWDc",
+    "url": "https://www.youtube.com/watch?v=TPh1srfrWDc",
+    "title": "ROE Session   TDS   2024 11 16 19 52",
+    "duration": 4392,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241117-TPh1srfrWDc.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "ifr24jckGxU",
+    "url": "https://www.youtube.com/watch?v=ifr24jckGxU",
+    "title": "TA's Session   TDS \u2013 2024 11 07 19 58 GMT+05 30 \u2013 How to hack Project 1 and possibly ROE, pdf scrapi",
+    "duration": 8057,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241116-ifr24jckGxU.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "FOCsSa7nRCg",
+    "url": "https://www.youtube.com/watch?v=FOCsSa7nRCg",
+    "title": "ROE Session   TDS   2024 11 15 19 53",
+    "duration": 7254,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241116-FOCsSa7nRCg.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "hx0BpZT1ILQ",
+    "url": "https://www.youtube.com/watch?v=hx0BpZT1ILQ",
+    "title": "TA's Session   TDS \u2013 2024 11 10 19 49 GMT+05 30 \u2013 Recording",
+    "duration": 5966,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241115-hx0BpZT1ILQ.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "FU3cuppNuy8",
+    "url": "https://www.youtube.com/watch?v=FU3cuppNuy8",
+    "title": "TA's Session   TDS   2024 11 14 19 54",
+    "duration": 6738,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241115-FU3cuppNuy8.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "7tggFDMXWi8",
+    "url": "https://www.youtube.com/watch?v=7tggFDMXWi8",
+    "title": "TA's Session   TDS \u2013 2024 11 04 16 56 IST \u2013 Recording",
+    "duration": 6935,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241105-7tggFDMXWi8.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "V97UfXmtTOU",
+    "url": "https://www.youtube.com/watch?v=V97UfXmtTOU",
+    "title": "TA's Session   TDS \u2013 2024 10 27 19 55 IST \u2013 Recording",
+    "duration": 6327,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241031-V97UfXmtTOU.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "LaR6fK22HEw",
+    "url": "https://www.youtube.com/watch?v=LaR6fK22HEw",
+    "title": "TA's Session   TDS \u2013 2024 10 24 19 50 IST \u2013 Recording 2",
+    "duration": 9685,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241027-LaR6fK22HEw.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "oqXfJKa8_ro",
+    "url": "https://www.youtube.com/watch?v=oqXfJKa8_ro",
+    "title": "TA's Session   TDS \u2013 2024-10-20 19:50 IST \u2013 Recording",
+    "duration": 7145,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241022-oqXfJKa8_ro.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "lV3i2fB8wbk",
+    "url": "https://www.youtube.com/watch?v=lV3i2fB8wbk",
+    "title": "TAs Session - 2024 10 17 20:09:44",
+    "duration": 6625,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241022-lV3i2fB8wbk.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "Z31q3IYTTps",
+    "url": "https://www.youtube.com/watch?v=Z31q3IYTTps",
+    "title": "TA's Session   TDS \u2013 2024 10 13 19 49 IST \u2013 Recording",
+    "duration": 7900,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241017-Z31q3IYTTps.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "Ery2oia9vMo",
+    "url": "https://www.youtube.com/watch?v=Ery2oia9vMo",
+    "title": "TA's Session   TDS \u2013 2024 10 06 19 54 IST \u2013 Recording",
+    "duration": 5726,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241016-Ery2oia9vMo.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "PNBZa74Gx7s",
+    "url": "https://www.youtube.com/watch?v=PNBZa74Gx7s",
+    "title": "TA's Session   TDS \u2013 2024 09 29 19 49 IST \u2013 Recording",
+    "duration": 6023,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20241002-PNBZa74Gx7s.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "NbrQTc03k04",
+    "url": "https://www.youtube.com/watch?v=NbrQTc03k04",
+    "title": "TA Session 29th August: Revision: Modules 7 to 9, CSS selectors, Javascript",
+    "duration": 5107,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240830-NbrQTc03k04.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "EXo2DTLgxfU",
+    "url": "https://www.youtube.com/watch?v=EXo2DTLgxfU",
+    "title": "TA Session 25th August: Revision: Modules 4 to 6",
+    "duration": 6693,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240826-EXo2DTLgxfU.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "-_6312YVVM8",
+    "url": "https://www.youtube.com/watch?v=-_6312YVVM8",
+    "title": "TA Session 22 August: Mock and End Term, Revision: Modules 1 to 3",
+    "duration": 7580,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240824--_6312YVVM8.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "Gf85Cw2hwEU",
+    "url": "https://www.youtube.com/watch?v=Gf85Cw2hwEU",
+    "title": "TA Session 19 August: Streamlit, Heroku",
+    "duration": 6455,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240820-Gf85Cw2hwEU.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "fpxvSk7Qa_I",
+    "url": "https://www.youtube.com/watch?v=fpxvSk7Qa_I",
+    "title": "TA Session 19 July: ROE Survival : Part 2",
+    "duration": 8364,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240720-fpxvSk7Qa_I.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "23Ty7oaEtq4",
+    "url": "https://www.youtube.com/watch?v=23Ty7oaEtq4",
+    "title": "TA Session 18 July: The best ROE Survival Strategies, Tricks and Tips: Part 1",
+    "duration": 7923,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240719-23Ty7oaEtq4.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "ELZf0n_0u9w",
+    "url": "https://www.youtube.com/watch?v=ELZf0n_0u9w",
+    "title": "\"TA session 12 July : week 5 , LLM API and embedding\"",
+    "duration": 6880,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240715-ELZf0n_0u9w.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "MQgOy5RNNz0",
+    "url": "https://www.youtube.com/watch?v=MQgOy5RNNz0",
+    "title": "TA session 14 July : ROE intro and strategy",
+    "duration": 4531,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240715-MQgOy5RNNz0.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "3OdReZsvi2w",
+    "url": "https://www.youtube.com/watch?v=3OdReZsvi2w",
+    "title": "TA Session 11 July: LLM APi Setup and Use",
+    "duration": 10099,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240712-3OdReZsvi2w.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "ce18AYM71Y8",
+    "url": "https://www.youtube.com/watch?v=ce18AYM71Y8",
+    "title": "TA Session 7 July: Project Discussion, and Excel Filters, Slope Regression",
+    "duration": 6713,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240708-ce18AYM71Y8.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "97BfmXO0i7E",
+    "url": "https://www.youtube.com/watch?v=97BfmXO0i7E",
+    "title": "TA Session 4 July: More Pandas, Parquet processing, Forecast.ETS, Database Processing and Week 4 GA",
+    "duration": 6498,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240705-97BfmXO0i7E.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "Mmj6GE-zymE",
+    "url": "https://www.youtube.com/watch?v=Mmj6GE-zymE",
+    "title": "TA Session 30 June : More complex webscraping",
+    "duration": 7559,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240701-Mmj6GE-zymE.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "D0b4n1k2K5I",
+    "url": "https://www.youtube.com/watch?v=D0b4n1k2K5I",
+    "title": "TA Session 27 June : Processing files with Pandas, Open Refine and Week 3 Graded Assignment",
+    "duration": 6668,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240701-D0b4n1k2K5I.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "uKvonP6TKzk",
+    "url": "https://www.youtube.com/watch?v=uKvonP6TKzk",
+    "title": "TA session 20 June : Week 2 concepts ,API, JSON, PDF scraping and GA discussion",
+    "duration": 9146,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240625-uKvonP6TKzk.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "KkHpfaIJN90",
+    "url": "https://www.youtube.com/watch?v=KkHpfaIJN90",
+    "title": "A session 23 June : Web scraping with cookies and understanding JSON",
+    "duration": 7059,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240625-KkHpfaIJN90.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "IZe16QtSYtw",
+    "url": "https://www.youtube.com/watch?v=IZe16QtSYtw",
+    "title": "TA Session 16 June : Introduction to HTML and web scraping",
+    "duration": 7635,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240618-IZe16QtSYtw.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "8DC2d5sLgno",
+    "url": "https://www.youtube.com/watch?v=8DC2d5sLgno",
+    "title": "TA session 13 June : Introduction and week 1,2 recap",
+    "duration": 7378,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240614-8DC2d5sLgno.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "356zqogHPnw",
+    "url": "https://www.youtube.com/watch?v=356zqogHPnw",
+    "title": "ET revision : Attribute related to Anonymization and autocorrelation plot",
+    "duration": 3732,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240426-356zqogHPnw.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "BSFnjDbCIJE",
+    "url": "https://www.youtube.com/watch?v=BSFnjDbCIJE",
+    "title": "TA session : PYQ April 23 discussion part - 2",
+    "duration": 7743,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240421-BSFnjDbCIJE.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "TxCA22mFuXc",
+    "url": "https://www.youtube.com/watch?v=TxCA22mFuXc",
+    "title": "TA session : PYQ April 23 discussion part - 1",
+    "duration": 6292,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240420-TxCA22mFuXc.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "JdxqIUBmuic",
+    "url": "https://www.youtube.com/watch?v=JdxqIUBmuic",
+    "title": "TA session  : PYQ Dec 23 discussion",
+    "duration": 4324,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240419-JdxqIUBmuic.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "2miaPi6k2w0",
+    "url": "https://www.youtube.com/watch?v=2miaPi6k2w0",
+    "title": "05 ROE revision session jan 24",
+    "duration": 10617,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240308-2miaPi6k2w0.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "8S_jvsjtaYg",
+    "url": "https://www.youtube.com/watch?v=8S_jvsjtaYg",
+    "title": "04 - XML intro and scraping",
+    "duration": 7422,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240307-8S_jvsjtaYg.md",
+      "topics\\live-sessions.md",
+      "topics\\scraping-live-sessions.md"
+    ]
+  },
+  {
+    "id": "I3auyTYORTs",
+    "url": "https://www.youtube.com/watch?v=I3auyTYORTs",
+    "title": "02 - Fundamentals of web scraping with urllib and BeautifulSoup",
+    "duration": 5868,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240220-I3auyTYORTs.md",
+      "topics\\live-sessions.md",
+      "topics\\scraping-live-sessions.md"
+    ]
+  },
+  {
+    "id": "DryMIxMf3VU",
+    "url": "https://www.youtube.com/watch?v=DryMIxMf3VU",
+    "title": "03 - Intermediate web scraping use of cookies",
+    "duration": 8390,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240220-DryMIxMf3VU.md",
+      "topics\\live-sessions.md",
+      "topics\\scraping-live-sessions.md"
+    ]
+  },
+  {
+    "id": "cAriusuJsmw",
+    "url": "https://www.youtube.com/watch?v=cAriusuJsmw",
+    "title": "01 -  Intro to Web scraping and HTML",
+    "duration": 5622,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20240220-cAriusuJsmw.md",
+      "topics\\live-sessions.md",
+      "topics\\scraping-live-sessions.md"
+    ]
+  },
+  {
+    "id": "s9zNQoYNct8",
+    "url": "https://www.youtube.com/watch?v=s9zNQoYNct8",
+    "title": "Live Session - 2",
+    "duration": 1747,
+    "sources": [
+      "channel_videos",
+      "playlist_tsv"
+    ],
+    "repo_files": [
+      "live-sessions\\20230622-s9zNQoYNct8.md",
+      "topics\\live-sessions.md"
+    ]
+  },
+  {
+    "id": "g0WRBXuZs8o",
+    "url": "https://www.youtube.com/watch?v=g0WRBXuZs8o",
+    "title": "TDS - Workshop | December 20th 2026",
+    "duration": 7399,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "pN1coEDNKD4",
+    "url": "https://www.youtube.com/watch?v=pN1coEDNKD4",
+    "title": "TDS - Workshop | December 12th 2026",
+    "duration": 5980,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "_QtmfLyGc30",
+    "url": "https://www.youtube.com/watch?v=_QtmfLyGc30",
+    "title": "TDS - Workshop  | November 28th 2026",
+    "duration": 8421,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "H-9oGn_pSPo",
+    "url": "https://www.youtube.com/watch?v=H-9oGn_pSPo",
+    "title": "TDS - Workshop | November 22th 2026",
+    "duration": 6141,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "vTWMF9_t-5A",
+    "url": "https://www.youtube.com/watch?v=vTWMF9_t-5A",
+    "title": "TDS - Workshop - 7 Nov",
+    "duration": 2236,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "OMnik-LKD9E",
+    "url": "https://www.youtube.com/watch?v=OMnik-LKD9E",
+    "title": "TDS - Workshop | WebMCP | 24th October",
+    "duration": 6301,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "L3JAqlep7E8",
+    "url": "https://www.youtube.com/watch?v=L3JAqlep7E8",
+    "title": "TDS Workshop | Docker | 17th Oct 2026",
+    "duration": 4807,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "b_7LJkaXJ0c",
+    "url": "https://www.youtube.com/watch?v=b_7LJkaXJ0c",
+    "title": "TDS Bootcamp Session 3 | 10th October 2026",
+    "duration": 7881,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "7L5QnnNYibc",
+    "url": "https://www.youtube.com/watch?v=7L5QnnNYibc",
+    "title": "TDS Live Session ET 4 | 10th September 2026",
+    "duration": 4431,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "HisSSTHYhfU",
+    "url": "https://www.youtube.com/watch?v=HisSSTHYhfU",
+    "title": "TDS Live Session ET 3 | 3rd September 2026",
+    "duration": 2846,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "5NcE91ofpsw",
+    "url": "https://www.youtube.com/watch?v=5NcE91ofpsw",
+    "title": "TDS Live Session ET 2 | 28th August 2026",
+    "duration": 2601,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "ioUItsucm5E",
+    "url": "https://www.youtube.com/watch?v=ioUItsucm5E",
+    "title": "TDS Live Session ET 1 | 27th August 2026",
+    "duration": 3246,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "8aKfnaG1oLA",
+    "url": "https://www.youtube.com/watch?v=8aKfnaG1oLA",
+    "title": "TDS Live Session Week 10 Session 1 | 20th August 2026",
+    "duration": 3525,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "4wtvQe9DIBM",
+    "url": "https://www.youtube.com/watch?v=4wtvQe9DIBM",
+    "title": "Special Session 8th August - Prof. Anand S. TDS",
+    "duration": 3631,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "FWkSxiwamcg",
+    "url": "https://www.youtube.com/watch?v=FWkSxiwamcg",
+    "title": "TDS Live Session Week 8 Session 4 | 9th August 2026",
+    "duration": 4040,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "IgcL2ToQDxk",
+    "url": "https://www.youtube.com/watch?v=IgcL2ToQDxk",
+    "title": "TDS Live Session Week 8 Session 2 | 8th August 2026",
+    "duration": 2456,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "V45BTr0NFn8",
+    "url": "https://www.youtube.com/watch?v=V45BTr0NFn8",
+    "title": "TDS Live Session Week 8 Session 1 | 6th August 2026",
+    "duration": 3246,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "hiNUOr5c0aI",
+    "url": "https://www.youtube.com/watch?v=hiNUOr5c0aI",
+    "title": "TDS Live Session Week 7 Session 3 | 1st August 2026",
+    "duration": 2956,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "y_Yy1WCooFE",
+    "url": "https://www.youtube.com/watch?v=y_Yy1WCooFE",
+    "title": "TDS Live Session Week 7 Session 2 | 31st July 2026",
+    "duration": 3151,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "DCSAgaX_kMI",
+    "url": "https://www.youtube.com/watch?v=DCSAgaX_kMI",
+    "title": "TDS Live Session Week 7 Session 1 | 30th July 2026",
+    "duration": 3966,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "tT2EKRKwTpM",
+    "url": "https://www.youtube.com/watch?v=tT2EKRKwTpM",
+    "title": "TDS Live Session Week 6 Session 4 | 26th July 2026",
+    "duration": 2326,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "XZWeIpR1658",
+    "url": "https://www.youtube.com/watch?v=XZWeIpR1658",
+    "title": "TDS Live Session Week 6 Session 2 | 24th July 2026",
+    "duration": 3798,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "dpcFj7FO1Dw",
+    "url": "https://www.youtube.com/watch?v=dpcFj7FO1Dw",
+    "title": "TDS Live Session Week 6 Session 1 | 23rd July 2026",
+    "duration": 4041,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "fxb_edJqOdU",
+    "url": "https://www.youtube.com/watch?v=fxb_edJqOdU",
+    "title": "TDS Live Session Week 5 Session 2 | 20th July 2026",
+    "duration": 1931,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "TN8jNpaaqIc",
+    "url": "https://www.youtube.com/watch?v=TN8jNpaaqIc",
+    "title": "TDS Live Session Week 5 Session 1 | 16th July 2026",
+    "duration": 26,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "NAu5jFeX8n8",
+    "url": "https://www.youtube.com/watch?v=NAu5jFeX8n8",
+    "title": "TDS Live Session Week 4 Session 4 | 12th July 2026",
+    "duration": 5606,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "BJs7JakDoIw",
+    "url": "https://www.youtube.com/watch?v=BJs7JakDoIw",
+    "title": "TDS Live Session Week 4 Session 2 | 10th July 2026",
+    "duration": 3801,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "727ECXQPTeA",
+    "url": "https://www.youtube.com/watch?v=727ECXQPTeA",
+    "title": "TDS Live Session Week 4 Session 1 | 9th July 2026",
+    "duration": 3681,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "BxENUKc8hAw",
+    "url": "https://www.youtube.com/watch?v=BxENUKc8hAw",
+    "title": "TDS Live Session Week 3 Session 4 | 5th July 2026",
+    "duration": 4281,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "a_7f_msAaVQ",
+    "url": "https://www.youtube.com/watch?v=a_7f_msAaVQ",
+    "title": "TDS Live Session Week 3 Session 3 | 4th July 2026",
+    "duration": 5031,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "NJPb4CSBb1I",
+    "url": "https://www.youtube.com/watch?v=NJPb4CSBb1I",
+    "title": "TDS Live Session Week 3 Session 2 | 3rd July 2026",
+    "duration": 4896,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "OZCNngQLKW4",
+    "url": "https://www.youtube.com/watch?v=OZCNngQLKW4",
+    "title": "TDS Live Session Week 3 Session 1 | 2nd July 2026",
+    "duration": 5986,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "s2sttJZU3yg",
+    "url": "https://www.youtube.com/watch?v=s2sttJZU3yg",
+    "title": "TDS Live Session Week 2 Session 4 | 28th June 2026",
+    "duration": 4551,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "8i_kmUOdRIg",
+    "url": "https://www.youtube.com/watch?v=8i_kmUOdRIg",
+    "title": "TDS Live Session Week 2 Session 3 | 27th June 2026",
+    "duration": 5126,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "y2I1HvKWfOY",
+    "url": "https://www.youtube.com/watch?v=y2I1HvKWfOY",
+    "title": "TDS Live Session Week 2 Session 2 | 26th June 2026",
+    "duration": 3641,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "KTieO10MMqc",
+    "url": "https://www.youtube.com/watch?v=KTieO10MMqc",
+    "title": "TDS Live Session Week 2 Session 1 | 25th June 2026",
+    "duration": 4901,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "TdTx50QbDmY",
+    "url": "https://www.youtube.com/watch?v=TdTx50QbDmY",
+    "title": "TDS Live Session Week 1 Session 4 | 21st June 2026",
+    "duration": 4661,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "5n73BYmRZtQ",
+    "url": "https://www.youtube.com/watch?v=5n73BYmRZtQ",
+    "title": "TDS Live Session Week 1 Session 3 | 20th June 2026",
+    "duration": 4421,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "xxC7QM4j6ek",
+    "url": "https://www.youtube.com/watch?v=xxC7QM4j6ek",
+    "title": "TDS Live Session Week 1 Session 2 | 19th June 2026",
+    "duration": 4146,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "-M-BwxovjU8",
+    "url": "https://www.youtube.com/watch?v=-M-BwxovjU8",
+    "title": "TDS Live Session Week 1 Session 1 | 18th June 2026",
+    "duration": 4431,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "sfuYiW4h2bQ",
+    "url": "https://www.youtube.com/watch?v=sfuYiW4h2bQ",
+    "title": "TDS Bootcamp Day 5 \u2014 Git & Github Setup",
+    "duration": 6529,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "l2WJgloOfmg",
+    "url": "https://www.youtube.com/watch?v=l2WJgloOfmg",
+    "title": "TDS Bootcamp Day 4 \u2014 API & Chrome Dev Tools",
+    "duration": 7391,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "Md8zQ2fZPho",
+    "url": "https://www.youtube.com/watch?v=Md8zQ2fZPho",
+    "title": "TDS Bootcamp Day 3 \u2014 VSCode Setup and Python with UV",
+    "duration": 6036,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "gj776GZMd0o",
+    "url": "https://www.youtube.com/watch?v=gj776GZMd0o",
+    "title": "TDS Bootcamp Day 2 \u2014 Linux Shell Essentials",
+    "duration": 6886,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "EwbskoWc-D4",
+    "url": "https://www.youtube.com/watch?v=EwbskoWc-D4",
+    "title": "TDS Bootcamp Day 1 \u2014 Setup & Filesystem Basics",
+    "duration": 8701,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "NG1yxkl3Exw",
+    "url": "https://www.youtube.com/watch?v=NG1yxkl3Exw",
+    "title": "TDS Jan 2026 - 8 May",
+    "duration": 2711,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "pbAYhZ17iTQ",
+    "url": "https://www.youtube.com/watch?v=pbAYhZ17iTQ",
+    "title": "TDS Jan 2026 - 3 May",
+    "duration": 8116,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "TNaYhbfWDCg",
+    "url": "https://www.youtube.com/watch?v=TNaYhbfWDCg",
+    "title": "TDS Jan 2026 - 1st May",
+    "duration": 2246,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "aNt9EIOC6Qo",
+    "url": "https://www.youtube.com/watch?v=aNt9EIOC6Qo",
+    "title": "TDS Jan 2026 - 26 April",
+    "duration": 3941,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "VTTASn06b1g",
+    "url": "https://www.youtube.com/watch?v=VTTASn06b1g",
+    "title": "Tds - Jan 2026 - 25 Apr 2026",
+    "duration": 866,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "MfHs0je83K4",
+    "url": "https://www.youtube.com/watch?v=MfHs0je83K4",
+    "title": "TDS 2026 04 24 Live Session",
+    "duration": 2636,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "ytLNScB0k2s",
+    "url": "https://www.youtube.com/watch?v=ytLNScB0k2s",
+    "title": "TDS 2026 04 19 Live Session",
+    "duration": 5186,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "Kt_OanXairI",
+    "url": "https://www.youtube.com/watch?v=Kt_OanXairI",
+    "title": "Tds - 2026-04-17",
+    "duration": 4221,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "ZdzZ64ewYsc",
+    "url": "https://www.youtube.com/watch?v=ZdzZ64ewYsc",
+    "title": "2026 04 03 - TDS Jan 2026",
+    "duration": 3151,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "W0WCnHlcYUw",
+    "url": "https://www.youtube.com/watch?v=W0WCnHlcYUw",
+    "title": "2026 03 30 - TDS Jan 2026",
+    "duration": 4296,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "Bxt9XCghX9E",
+    "url": "https://www.youtube.com/watch?v=Bxt9XCghX9E",
+    "title": "2026 03 29 Week 3 - Session 2 TDS Jan 2026",
+    "duration": 3656,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "iohAPrAuRtU",
+    "url": "https://www.youtube.com/watch?v=iohAPrAuRtU",
+    "title": "2026 03 22 - TDS Jan 2026",
+    "duration": 8028,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "a56xNuIfFU8",
+    "url": "https://www.youtube.com/watch?v=a56xNuIfFU8",
+    "title": "2026-03-13 TA Session Deployment",
+    "duration": 6469,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "wkKraaOnxQ8",
+    "url": "https://www.youtube.com/watch?v=wkKraaOnxQ8",
+    "title": "2026 03 08 Week 5 - Session 1 TDS Jan 2026",
+    "duration": 6961,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "RBsby0p-fkg",
+    "url": "https://www.youtube.com/watch?v=RBsby0p-fkg",
+    "title": "2026 06 March Week4 TA Session",
+    "duration": 5306,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "pJwCwdoPQvE",
+    "url": "https://www.youtube.com/watch?v=pJwCwdoPQvE",
+    "title": "Live Session",
+    "duration": 4911,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "lQPr5Ne5QYk",
+    "url": "https://www.youtube.com/watch?v=lQPr5Ne5QYk",
+    "title": "Live Session 17th Oct 2023",
+    "duration": 3686,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "LRKDKcAN3lk",
+    "url": "https://www.youtube.com/watch?v=LRKDKcAN3lk",
+    "title": "Live Session - Tue 10 Oct 23",
+    "duration": 5146,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "9yl5ehxX2sc",
+    "url": "https://www.youtube.com/watch?v=9yl5ehxX2sc",
+    "title": "Week 10",
+    "duration": 185,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "pmN9nEGeDCU",
+    "url": "https://www.youtube.com/watch?v=pmN9nEGeDCU",
+    "title": "Week 10",
+    "duration": 15,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "7Qb-blVik_4",
+    "url": "https://www.youtube.com/watch?v=7Qb-blVik_4",
+    "title": "Live Session - TDS",
+    "duration": 3626,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "v075uLSh-mU",
+    "url": "https://www.youtube.com/watch?v=v075uLSh-mU",
+    "title": "Week 8",
+    "duration": 4631,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "CeypT73icj0",
+    "url": "https://www.youtube.com/watch?v=CeypT73icj0",
+    "title": "Live Session 20230718",
+    "duration": 1861,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "HcMi8vhbGXw",
+    "url": "https://www.youtube.com/watch?v=HcMi8vhbGXw",
+    "title": "Week 6 Live Sessoin",
+    "duration": 461,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "QGCDHvrQp-E",
+    "url": "https://www.youtube.com/watch?v=QGCDHvrQp-E",
+    "title": "Week 5 Live Session",
+    "duration": 2516,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "xDIljfVL8LA",
+    "url": "https://www.youtube.com/watch?v=xDIljfVL8LA",
+    "title": "Live Session - TDS",
+    "duration": 620,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "EW-lxrjE3KE",
+    "url": "https://www.youtube.com/watch?v=EW-lxrjE3KE",
+    "title": "Live Session - TDS",
+    "duration": 731,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "PvkClJMqtaY",
+    "url": "https://www.youtube.com/watch?v=PvkClJMqtaY",
+    "title": "Live Session - TDS",
+    "duration": 2016,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "tZWlNud8Ekc",
+    "url": "https://www.youtube.com/watch?v=tZWlNud8Ekc",
+    "title": "Live Session - TDS",
+    "duration": 3505,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "v5QWJ1lwSQ0",
+    "url": "https://www.youtube.com/watch?v=v5QWJ1lwSQ0",
+    "title": "Live Session - TDS",
+    "duration": 2241,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "o4RBEUcM6K0",
+    "url": "https://www.youtube.com/watch?v=o4RBEUcM6K0",
+    "title": "Live Session - TDS",
+    "duration": 661,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "LvC3AGRjfMg",
+    "url": "https://www.youtube.com/watch?v=LvC3AGRjfMg",
+    "title": "Live Session - TDS",
+    "duration": 955,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "tuzqStd8Vuw",
+    "url": "https://www.youtube.com/watch?v=tuzqStd8Vuw",
+    "title": "Live Session - TDS",
+    "duration": 3165,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "O-pIPyaEFdw",
+    "url": "https://www.youtube.com/watch?v=O-pIPyaEFdw",
+    "title": "jdr-pquo-vza",
+    "duration": 2611,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "kk_otnV2TvI",
+    "url": "https://www.youtube.com/watch?v=kk_otnV2TvI",
+    "title": "Live Session - TDS",
+    "duration": 15,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "RyKH32HT7ro",
+    "url": "https://www.youtube.com/watch?v=RyKH32HT7ro",
+    "title": "Live Session - TDS",
+    "duration": 2230,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "voG8HnN8JiM",
+    "url": "https://www.youtube.com/watch?v=voG8HnN8JiM",
+    "title": "TDS Live session| 01-Nov-2022",
+    "duration": 446,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "O3xTQhPDZBo",
+    "url": "https://www.youtube.com/watch?v=O3xTQhPDZBo",
+    "title": "Live Session - TDS",
+    "duration": 4196,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "8HOuWhn9x58",
+    "url": "https://www.youtube.com/watch?v=8HOuWhn9x58",
+    "title": "Live Session - Week 4",
+    "duration": 526,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "jxRZuPO4EN0",
+    "url": "https://www.youtube.com/watch?v=jxRZuPO4EN0",
+    "title": "Live Session - Week 3",
+    "duration": 3785,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "jgZyqPt6ozI",
+    "url": "https://www.youtube.com/watch?v=jgZyqPt6ozI",
+    "title": "Live Session - Week 2",
+    "duration": 2056,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "bbhmW8LPqmc",
+    "url": "https://www.youtube.com/watch?v=bbhmW8LPqmc",
+    "title": "Live Session - Week 1",
+    "duration": 3780,
+    "sources": [
+      "channel_streams"
+    ],
+    "repo_files": []
+  },
+  {
+    "id": "igWlYl3asKw",
+    "url": "https://www.youtube.com/watch?v=igWlYl3asKw",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\labs\\week-1\\01-publish-python-library-pypi-uv.md",
+      "2026-05\\week-1\\02-uv-1-basics.md",
+      "2026-09\\week-1\\02-uv-1-basics.md",
+      "topics\\uv.md"
+    ]
+  },
+  {
+    "id": "G3hpAeoZ4ek",
+    "url": "https://www.youtube.com/watch?v=G3hpAeoZ4ek",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\labs\\week-1\\02-burpsuite-traffic-debugging.md",
+      "2026-05\\week-1\\07-requestly.md",
+      "2026-09\\week-1\\07-requestly.md"
+    ]
+  },
+  {
+    "id": "Lb5D892-2HY",
+    "url": "https://www.youtube.com/watch?v=Lb5D892-2HY",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\labs\\week-2\\01-llm-deployment.md",
+      "2026-05\\week-2\\11-local-llms-1-basics.md",
+      "2026-09\\week-2\\11-local-llms-1-basics.md",
+      "topics\\ollama.md"
+    ]
+  },
+  {
+    "id": "77c12i5C64U",
+    "url": "https://www.youtube.com/watch?v=77c12i5C64U",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\labs\\week-2\\02-socket-chat.md"
+    ]
+  },
+  {
+    "id": "525j4-5uM2k",
+    "url": "https://www.youtube.com/watch?v=525j4-5uM2k",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\labs\\week-2\\02-socket-chat.md"
+    ]
+  },
+  {
+    "id": "Tn6-PIqc4UM",
+    "url": "https://www.youtube.com/watch?v=Tn6-PIqc4UM",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\labs\\week-3\\youtube-subtitles-topics-json-pipeline.md"
+    ]
+  },
+  {
+    "id": "0RS9W8MtZe4",
+    "url": "https://www.youtube.com/watch?v=0RS9W8MtZe4",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\labs\\week-3\\youtube-subtitles-topics-json-pipeline.md"
+    ]
+  },
+  {
+    "id": "lvZk_sc8u5I",
+    "url": "https://www.youtube.com/watch?v=lvZk_sc8u5I",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\labs\\week-8\\09-full-gcp-walkthrough.md"
+    ]
+  },
+  {
+    "id": "X-DHaQLrBi8",
+    "url": "https://www.youtube.com/watch?v=X-DHaQLrBi8",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\03-bash-scripting.md",
+      "2026-09\\week-1\\03-bash-scripting.md",
+      "topics\\bash.md"
+    ]
+  },
+  {
+    "id": "oxuRxtrO2Ag",
+    "url": "https://www.youtube.com/watch?v=oxuRxtrO2Ag",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\03-bash-scripting.md",
+      "2026-09\\week-1\\03-bash-scripting.md",
+      "topics\\bash.md"
+    ]
+  },
+  {
+    "id": "HVsySz-h9r4",
+    "url": "https://www.youtube.com/watch?v=HVsySz-h9r4",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\04-git-github.md",
+      "2026-09\\week-1\\04-git-github.md",
+      "topics\\git.md"
+    ]
+  },
+  {
+    "id": "RGOj5yH7evk",
+    "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\04-git-github.md",
+      "2026-09\\week-1\\04-git-github.md",
+      "topics\\git.md"
+    ]
+  },
+  {
+    "id": "8Xyn8R9eKB8",
+    "url": "https://www.youtube.com/watch?v=8Xyn8R9eKB8",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\05-sqlite.md",
+      "2026-09\\week-1\\05-sqlite.md",
+      "topics\\sqlite.md"
+    ]
+  },
+  {
+    "id": "Ohj-CqALrwk",
+    "url": "https://www.youtube.com/watch?v=Ohj-CqALrwk",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\05-sqlite.md",
+      "2026-09\\week-1\\05-sqlite.md",
+      "topics\\sqlite.md"
+    ]
+  },
+  {
+    "id": "7XUibDYw4mc",
+    "url": "https://www.youtube.com/watch?v=7XUibDYw4mc",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\06-http-clients.md",
+      "2026-09\\week-1\\06-http-clients.md",
+      "topics\\http-requests.md"
+    ]
+  },
+  {
+    "id": "VywxIQ2ZXw4",
+    "url": "https://www.youtube.com/watch?v=VywxIQ2ZXw4",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\06-http-clients.md",
+      "2026-09\\week-1\\06-http-clients.md",
+      "topics\\http-requests.md"
+    ]
+  },
+  {
+    "id": "xrqmAffe86k",
+    "url": "https://www.youtube.com/watch?v=xrqmAffe86k",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\07-requestly.md",
+      "2026-09\\week-1\\07-requestly.md"
+    ]
+  },
+  {
+    "id": "GpOO5iKzOmY",
+    "url": "https://www.youtube.com/watch?v=GpOO5iKzOmY",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\08-data-formats.md",
+      "2026-09\\week-1\\08-data-formats.md",
+      "topics\\json.md"
+    ]
+  },
+  {
+    "id": "jeIBNn5Y5fI",
+    "url": "https://www.youtube.com/watch?v=jeIBNn5Y5fI",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\08-data-formats.md",
+      "2026-09\\week-1\\08-data-formats.md",
+      "topics\\unicode.md"
+    ]
+  },
+  {
+    "id": "HUBNt18RFbo",
+    "url": "https://www.youtube.com/watch?v=HUBNt18RFbo",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\08-data-formats.md",
+      "2026-09\\week-1\\08-data-formats.md",
+      "topics\\markdown.md"
+    ]
+  },
+  {
+    "id": "sT_zXIX3ZA0",
+    "url": "https://www.youtube.com/watch?v=sT_zXIX3ZA0",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\09-github-pages.md",
+      "2026-09\\week-1\\09-github-pages.md",
+      "topics\\github-pages.md"
+    ]
+  },
+  {
+    "id": "ydOTMQC7np0",
+    "url": "https://www.youtube.com/watch?v=ydOTMQC7np0",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-1\\10-latex.md",
+      "2026-09\\week-1\\10-latex.md"
+    ]
+  },
+  {
+    "id": "tLKKmouUams",
+    "url": "https://www.youtube.com/watch?v=tLKKmouUams",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\01-fastapi.md",
+      "2026-09\\week-2\\01-fastapi.md",
+      "topics\\fastapi.md"
+    ]
+  },
+  {
+    "id": "4KHiSt0oLJ0",
+    "url": "https://www.youtube.com/watch?v=4KHiSt0oLJ0",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\02-cors-middleware.md",
+      "2026-09\\week-2\\02-cors-middleware.md",
+      "topics\\cors.md"
+    ]
+  },
+  {
+    "id": "4ExQYRCwbzw",
+    "url": "https://www.youtube.com/watch?v=4ExQYRCwbzw",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\03-google-oauth.md",
+      "2026-09\\week-2\\03-google-oauth.md",
+      "topics\\google-auth.md"
+    ]
+  },
+  {
+    "id": "5iWhQWVXosU",
+    "url": "https://www.youtube.com/watch?v=5iWhQWVXosU",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\05-config-management.md",
+      "2026-09\\week-2\\05-config-management.md"
+    ]
+  },
+  {
+    "id": "YXfA5O5Mr18",
+    "url": "https://www.youtube.com/watch?v=YXfA5O5Mr18",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\06-docker-compose.md",
+      "2026-09\\week-2\\06-docker-compose.md",
+      "topics\\docker.md"
+    ]
+  },
+  {
+    "id": "gAkwW2tuIqE",
+    "url": "https://www.youtube.com/watch?v=gAkwW2tuIqE",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\06-docker-compose.md",
+      "2026-09\\week-2\\06-docker-compose.md",
+      "topics\\docker.md"
+    ]
+  },
+  {
+    "id": "5RQbdMn04Oc",
+    "url": "https://www.youtube.com/watch?v=5RQbdMn04Oc",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\06-docker-compose.md",
+      "2026-09\\week-2\\06-docker-compose.md",
+      "topics\\docker.md"
+    ]
+  },
+  {
+    "id": "sPmat30SE4k",
+    "url": "https://www.youtube.com/watch?v=sPmat30SE4k",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\07-deployment-platforms.md",
+      "2026-09\\week-2\\07-deployment-platforms.md",
+      "topics\\vercel.md"
+    ]
+  },
+  {
+    "id": "8R-cetf_sZ4",
+    "url": "https://www.youtube.com/watch?v=8R-cetf_sZ4",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\07-deployment-platforms.md",
+      "2026-09\\week-2\\07-deployment-platforms.md",
+      "topics\\vercel.md"
+    ]
+  },
+  {
+    "id": "DQjze1SlYd4",
+    "url": "https://www.youtube.com/watch?v=DQjze1SlYd4",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\07-deployment-platforms.md",
+      "2026-09\\week-2\\07-deployment-platforms.md",
+      "topics\\huggingface-spaces.md"
+    ]
+  },
+  {
+    "id": "-ARI4Cz-awo",
+    "url": "https://www.youtube.com/watch?v=-ARI4Cz-awo",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\08-logging-testing.md",
+      "2026-09\\week-2\\08-logging-testing.md"
+    ]
+  },
+  {
+    "id": "YbpKMIUjvK8",
+    "url": "https://www.youtube.com/watch?v=YbpKMIUjvK8",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\08-logging-testing.md",
+      "2026-09\\week-2\\08-logging-testing.md"
+    ]
+  },
+  {
+    "id": "pGSkPutCKtQ",
+    "url": "https://www.youtube.com/watch?v=pGSkPutCKtQ",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\09-observability.md",
+      "2026-09\\week-2\\09-observability.md"
+    ]
+  },
+  {
+    "id": "dfMdLGZLXSg",
+    "url": "https://www.youtube.com/watch?v=dfMdLGZLXSg",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\10-cloudflare-tunnels.md",
+      "2026-09\\week-2\\10-cloudflare-tunnels.md",
+      "topics\\ngrok.md"
+    ]
+  },
+  {
+    "id": "ey4u7OUAF3c",
+    "url": "https://www.youtube.com/watch?v=ey4u7OUAF3c",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\10-cloudflare-tunnels.md",
+      "2026-09\\week-2\\10-cloudflare-tunnels.md"
+    ]
+  },
+  {
+    "id": "U8lGbSaCCYI",
+    "url": "https://www.youtube.com/watch?v=U8lGbSaCCYI",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\11-local-llms-1-basics.md",
+      "2026-09\\week-2\\11-local-llms-1-basics.md"
+    ]
+  },
+  {
+    "id": "d1Fnfvat6nM",
+    "url": "https://www.youtube.com/watch?v=d1Fnfvat6nM",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\11-local-llms-1-basics.md",
+      "2026-09\\week-2\\11-local-llms-1-basics.md",
+      "topics\\llamafile.md"
+    ]
+  },
+  {
+    "id": "OOCioZC4tk0",
+    "url": "https://www.youtube.com/watch?v=OOCioZC4tk0",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\11-local-llms-2-lmstudio-ollama.md",
+      "2026-09\\week-2\\11-local-llms-2-lmstudio-ollama.md"
+    ]
+  },
+  {
+    "id": "8F_5pdcD3HY",
+    "url": "https://www.youtube.com/watch?v=8F_5pdcD3HY",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\11-local-llms-3-llamacpp-vllm.md",
+      "2026-09\\week-2\\11-local-llms-3-llamacpp-vllm.md"
+    ]
+  },
+  {
+    "id": "wykPErJ8M-8",
+    "url": "https://www.youtube.com/watch?v=wykPErJ8M-8",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-2\\11-local-llms-4-mlx-labs.md",
+      "2026-09\\week-2\\11-local-llms-4-mlx-labs.md"
+    ]
+  },
+  {
+    "id": "2BpCk4d2Cc0",
+    "url": "https://www.youtube.com/watch?v=2BpCk4d2Cc0",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\01-prompt-engineering-1-foundations.md",
+      "2026-09\\week-3\\01-prompt-engineering-1-foundations.md"
+    ]
+  },
+  {
+    "id": "_ZvnD73m40o",
+    "url": "https://www.youtube.com/watch?v=_ZvnD73m40o",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\01-prompt-engineering-1-foundations.md",
+      "2026-09\\week-3\\01-prompt-engineering-1-foundations.md",
+      "topics\\prompt-engineering.md"
+    ]
+  },
+  {
+    "id": "gq5uGNSUVx4",
+    "url": "https://www.youtube.com/watch?v=gq5uGNSUVx4",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\ai-coding-assistants.md",
+      "2026-09\\week-3\\ai-coding-assistants.md"
+    ]
+  },
+  {
+    "id": "6C0FjHoN3qE",
+    "url": "https://www.youtube.com/watch?v=6C0FjHoN3qE",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\ai-coding-assistants.md",
+      "2026-09\\week-3\\ai-coding-assistants.md"
+    ]
+  },
+  {
+    "id": "jLuwLJBQkIs",
+    "url": "https://www.youtube.com/watch?v=jLuwLJBQkIs",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\context-engineering.md",
+      "2026-09\\week-3\\context-engineering.md"
+    ]
+  },
+  {
+    "id": "4GiqzUHD5AA",
+    "url": "https://www.youtube.com/watch?v=4GiqzUHD5AA",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\context-engineering.md",
+      "2026-09\\week-3\\context-engineering.md"
+    ]
+  },
+  {
+    "id": "XkekH2z94Fo",
+    "url": "https://www.youtube.com/watch?v=XkekH2z94Fo",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\langsmith-litellm.md",
+      "2026-09\\week-3\\langsmith-litellm.md"
+    ]
+  },
+  {
+    "id": "wjZofJX0v4M",
+    "url": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\llm-architecture-survey.md",
+      "2026-09\\week-3\\llm-architecture-survey.md"
+    ]
+  },
+  {
+    "id": "wdeZIOJjjdE",
+    "url": "https://www.youtube.com/watch?v=wdeZIOJjjdE",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\multimodal-inputs.md",
+      "2026-09\\week-3\\multimodal-inputs.md"
+    ]
+  },
+  {
+    "id": "tECAkJAI_Vk",
+    "url": "https://www.youtube.com/watch?v=tECAkJAI_Vk",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\prompt-caching.md",
+      "2026-09\\week-3\\prompt-caching.md"
+    ]
+  },
+  {
+    "id": "nbJVJ1RPBEg",
+    "url": "https://www.youtube.com/watch?v=nbJVJ1RPBEg",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\similarity-search.md",
+      "2026-09\\week-3\\similarity-search.md"
+    ]
+  },
+  {
+    "id": "fuMKrKlaku4",
+    "url": "https://www.youtube.com/watch?v=fuMKrKlaku4",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\structured-output.md",
+      "2026-09\\week-3\\structured-output.md"
+    ]
+  },
+  {
+    "id": "yj-wSRJwrrc",
+    "url": "https://www.youtube.com/watch?v=yj-wSRJwrrc",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\structured-output.md",
+      "2026-09\\week-3\\structured-output.md"
+    ]
+  },
+  {
+    "id": "9rYOLzoDNrM",
+    "url": "https://www.youtube.com/watch?v=9rYOLzoDNrM",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\vector-embeddings.md",
+      "2026-09\\week-3\\vector-embeddings.md"
+    ]
+  },
+  {
+    "id": "ySus5ZS0b94",
+    "url": "https://www.youtube.com/watch?v=ySus5ZS0b94",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-3\\vector-embeddings.md",
+      "2026-09\\week-3\\vector-embeddings.md"
+    ]
+  },
+  {
+    "id": "r09tJfON6kE",
+    "url": "https://www.youtube.com/watch?v=r09tJfON6kE",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-4\\graphrag.md",
+      "2026-09\\week-4\\graphrag.md"
+    ]
+  },
+  {
+    "id": "wd7TZ4w1mSw",
+    "url": "https://www.youtube.com/watch?v=wd7TZ4w1mSw",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-4\\query-augmentation.md",
+      "2026-09\\week-4\\query-augmentation.md"
+    ]
+  },
+  {
+    "id": "IlNglM9bKLw",
+    "url": "https://www.youtube.com/watch?v=IlNglM9bKLw",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-4\\ragas-evaluation.md",
+      "2026-09\\week-4\\ragas-evaluation.md"
+    ]
+  },
+  {
+    "id": "a3SMraZWNNs",
+    "url": "https://www.youtube.com/watch?v=a3SMraZWNNs",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\agent-evaluation-benchmarking.md",
+      "2026-09\\week-5\\agent-evaluation-benchmarking.md"
+    ]
+  },
+  {
+    "id": "_Er8Hao_gmQ",
+    "url": "https://www.youtube.com/watch?v=_Er8Hao_gmQ",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\agent-evaluation-benchmarking.md",
+      "2026-09\\week-5\\agent-evaluation-benchmarking.md"
+    ]
+  },
+  {
+    "id": "ZvDkJsKE80k",
+    "url": "https://www.youtube.com/watch?v=ZvDkJsKE80k",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\agent-fundamentals.md",
+      "2026-09\\week-5\\agent-fundamentals.md"
+    ]
+  },
+  {
+    "id": "BacJ6sEhqMo",
+    "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\agent-memory-systems.md",
+      "2026-09\\week-5\\agent-memory-systems.md"
+    ]
+  },
+  {
+    "id": "3E-ADzhr3W8",
+    "url": "https://www.youtube.com/watch?v=3E-ADzhr3W8",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\async-parallelism.md",
+      "2026-09\\week-5\\async-parallelism.md"
+    ]
+  },
+  {
+    "id": "4biXYSNkn9Y",
+    "url": "https://www.youtube.com/watch?v=4biXYSNkn9Y",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\loop-engineering.md",
+      "2026-09\\week-5\\loop-engineering.md"
+    ]
+  },
+  {
+    "id": "cGuyrANVi4A",
+    "url": "https://www.youtube.com/watch?v=cGuyrANVi4A",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\mcp.md",
+      "2026-09\\week-5\\mcp.md"
+    ]
+  },
+  {
+    "id": "tzrwxLNHtRY",
+    "url": "https://www.youtube.com/watch?v=tzrwxLNHtRY",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\mcp.md",
+      "2026-09\\week-5\\mcp.md",
+      "topics\\ai-coding-tools.md"
+    ]
+  },
+  {
+    "id": "sWH0T4Zez6I",
+    "url": "https://www.youtube.com/watch?v=sWH0T4Zez6I",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\multi-agent-systems.md",
+      "2026-09\\week-5\\multi-agent-systems.md"
+    ]
+  },
+  {
+    "id": "bm6jegefGyY",
+    "url": "https://www.youtube.com/watch?v=bm6jegefGyY",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\sandboxing.md",
+      "2026-09\\week-5\\sandboxing.md"
+    ]
+  },
+  {
+    "id": "sV8HKlwsFag",
+    "url": "https://www.youtube.com/watch?v=sV8HKlwsFag",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\sandboxing.md",
+      "2026-09\\week-5\\sandboxing.md"
+    ]
+  },
+  {
+    "id": "fXizBc03D7E",
+    "url": "https://www.youtube.com/watch?v=fXizBc03D7E",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\specialized-agents.md",
+      "2026-09\\week-5\\specialized-agents.md"
+    ]
+  },
+  {
+    "id": "h8gMhXYAv1k",
+    "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\tool-calling.md",
+      "2026-09\\week-5\\tool-calling.md"
+    ]
+  },
+  {
+    "id": "gMeTK6zzaO4",
+    "url": "https://www.youtube.com/watch?v=gMeTK6zzaO4",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-5\\tool-calling.md",
+      "2026-09\\week-5\\tool-calling.md"
+    ]
+  },
+  {
+    "id": "afobK3UbTeE",
+    "url": "https://www.youtube.com/watch?v=afobK3UbTeE",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-6\\cloudflare-bot.md"
+    ]
+  },
+  {
+    "id": "lESeJ3EViCo",
+    "url": "https://www.youtube.com/watch?v=lESeJ3EViCo",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-6\\google-dork.md"
+    ]
+  },
+  {
+    "id": "yUlq6AzfkII",
+    "url": "https://www.youtube.com/watch?v=yUlq6AzfkII",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-6\\hidden-json-apis.md"
+    ]
+  },
+  {
+    "id": "VDf7nfjLwRU",
+    "url": "https://www.youtube.com/watch?v=VDf7nfjLwRU",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-6\\pagination-infinite-scroll.md"
+    ]
+  },
+  {
+    "id": "F4XFrHhhLow",
+    "url": "https://www.youtube.com/watch?v=F4XFrHhhLow",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-8\\01-cloud-storage-ml.md"
+    ]
+  },
+  {
+    "id": "6Kska20zQO4",
+    "url": "https://www.youtube.com/watch?v=6Kska20zQO4",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-8\\02-bigquery-ml.md"
+    ]
+  },
+  {
+    "id": "kn51WgTTjCw",
+    "url": "https://www.youtube.com/watch?v=kn51WgTTjCw",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-8\\03-mlflow.md"
+    ]
+  },
+  {
+    "id": "L7PfLk4a2oY",
+    "url": "https://www.youtube.com/watch?v=L7PfLk4a2oY",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-8\\04-finetuning-strategy.md",
+      "2026-05\\week-8\\06-finetuning-techniques.md"
+    ]
+  },
+  {
+    "id": "aeiUTRvh6yE",
+    "url": "https://www.youtube.com/watch?v=aeiUTRvh6yE",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-8\\05-huggingface-ecosystem.md"
+    ]
+  },
+  {
+    "id": "6TF_00jiivk",
+    "url": "https://www.youtube.com/watch?v=6TF_00jiivk",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-8\\07-quantization.md"
+    ]
+  },
+  {
+    "id": "QZSbRMIJlRw",
+    "url": "https://www.youtube.com/watch?v=QZSbRMIJlRw",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-05\\week-8\\08-gemma4-finetuning.md"
+    ]
+  },
+  {
+    "id": "_IK18goX4X8",
+    "url": "https://www.youtube.com/watch?v=_IK18goX4X8",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-09\\week-6\\agent-loops.md"
+    ]
+  },
+  {
+    "id": "1jlKUxqRQAw",
+    "url": "https://www.youtube.com/watch?v=1jlKUxqRQAw",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-09\\week-6\\agent-swarms.md"
+    ]
+  },
+  {
+    "id": "jT1rg3TBf-I",
+    "url": "https://www.youtube.com/watch?v=jT1rg3TBf-I",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-09\\week-6\\agentic-organization.md"
+    ]
+  },
+  {
+    "id": "yd9FyANPi3s",
+    "url": "https://www.youtube.com/watch?v=yd9FyANPi3s",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-09\\week-6\\delegating-to-agents.md"
+    ]
+  },
+  {
+    "id": "5-ekc3eXNvs",
+    "url": "https://www.youtube.com/watch?v=5-ekc3eXNvs",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-09\\week-6\\self-improving-loops.md"
+    ]
+  },
+  {
+    "id": "mEt-i8FunG8",
+    "url": "https://www.youtube.com/watch?v=mEt-i8FunG8",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-09\\week-6\\sub-agents.md"
+    ]
+  },
+  {
+    "id": "-lc9jwlK-vQ",
+    "url": "https://www.youtube.com/watch?v=-lc9jwlK-vQ",
+    "title": "",
+    "duration": null,
+    "sources": [
+      "repo_curated"
+    ],
+    "repo_files": [
+      "2026-09\\week-6\\swarm-memory.md"
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "built_at": "2026-12-26T13:23:14.075714+00:00",
+  "N": 4192,
+  "avgdl": 60.02,
+  "total_videos": 318,
+  "total_chunks": 4192,
+  "videos_with_chapters": 152,
+  "videos_with_transcripts": 0,
+  "videos_with_faq": 117,
+  "oldest_upload_date": "20220105",
+  "newest_upload_date": "20261221",
+  "shard_count": 1781,
+  "max_shard_kb": 197.1,
+  "avg_shard_kb": 4.9,
+  "total_shards_kb": 8726.9
+}

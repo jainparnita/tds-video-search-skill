@@ -1,0 +1,1 @@
+{"na":[7.936,[["97BfmXO0i7E",0,"f",6.0,113,"I usually use drop NA to handle nulls. Why are we using fillna(0) instead? ","TA Session 4 July: More Pandas, Parquet processing, Forecast.ETS,"]]]}
